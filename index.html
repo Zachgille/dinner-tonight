@@ -1,12 +1,116 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><title>Dinner tonight</title>
-<style>
-*{box-sizing:border-box}body{margin:auto;padding:22px 16px 64px;max-width:1100px;background:#faf7ef;color:#203e32;font:17px/1.52 system-ui}button,input,select{font:inherit;color:inherit;border:none;background:white;font-size:16px;min-height:45px;border-radius:14px;padding:10px 14px;cursor:pointer}input{cursor:text;width:100%;min-width:0}button:active{transform:scale(.98)}h1,h2,h3{font:normal 2.25rem/1.05 Georgia;margin:12px 0 18px;letter-spacing:-.035em}h1{font-size:clamp(2.55rem,7vw,4.6rem)}h3{font-size:1.75rem;margin-top:28px}small,.label{color:#994726;font-size:12px;letter-spacing:.13em;font-weight:750;text-transform:uppercase}nav,header,.bar{display:flex;align-items:center;gap:8px;justify-content:space-between}header button,.green,[aria-pressed=true]{background:#224936;color:white}nav{position:sticky;top:0;padding:10px 0;z-index:2;background:#faf7ef}select{max-width:40%;padding:8px}#chips{display:flex;gap:6px;overflow-x:auto;padding:3px 0 8px;scrollbar-width:none}#chips button{flex:none;border-radius:40px;font-size:14px}.bar{margin:10px 0 16px;font-size:14px}.bar button{background:transparent;font-weight:bold;padding:0 5px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(44%,218px),1fr));gap:22px 13px}.card{padding:0;text-align:left;background:transparent;align-self:start}.photo{display:block;aspect-ratio:1;overflow:hidden;background:#eae2d0;border-radius:18px;position:relative}.photo img{display:block;width:100%;height:100%;object-fit:cover}.photo i{display:block;width:100%;height:100%;background-size:400% 400%;transform:scale(1.065)}.card strong{display:block;font:600 1.17rem/1.14 Georgia;letter-spacing:-.02em;margin:9px 0 5px}.meta{font-size:14px;color:#655c4d}.card .meta{font-size:13px}.heart{position:absolute;right:8px;top:8px;background:white;color:#ab422d;padding:3px 9px;border-radius:50%}#recipe{max-width:630px;margin:auto}#recipe .photo{max-width:340px;margin:auto}#recipe nav button{font-size:15px}label{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e5dece;min-height:46px;padding:8px 0}input[type=checkbox]{width:20px;height:20px;min-height:0;flex:none;accent-color:#235336}input:checked+span{text-decoration:line-through;opacity:.6}ol{padding-left:26px}li{padding-left:6px;margin-bottom:13px}li::marker{color:#a54a2c;font-weight:bold}aside{background:#ede9d9;border-radius:16px;padding:18px;margin:22px 0}footer{margin-top:36px;font-size:13px;color:#756954}a{color:inherit}#credit{font-size:12px;color:#706459;text-align:center;overflow-wrap:anywhere;margin:8px 0}#credit a{margin-right:5px}#empty{padding:24px 0}body:has(#recipe:not([hidden])){padding-top:0}
-</style>
-<main id="home"><header><small>The family cookbook</small><button id="pick">Surprise me</button></header>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7ef">
+<title>Dinner tonight</title>
+<style>*{box-sizing:border-box}
+body{margin:auto;padding:18px 16px 64px;max-width:1100px;background:#faf7ef;color:#203e32;font:17px/1.52 system-ui,-apple-system,sans-serif}
+button,input,select{font:inherit;color:inherit;border:none;background:white;font-size:16px;min-height:45px;border-radius:14px;padding:10px 14px;cursor:pointer}
+input{cursor:text;width:100%;min-width:0}
+button:active{transform:scale(.98)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #994726;outline-offset:2px}
+h1,h2,h3{font:normal 2.25rem/1.05 Georgia,serif;margin:12px 0 16px;letter-spacing:-.035em}
+h1{font-size:clamp(2.4rem,7vw,4.4rem)}
+h3{font-size:1.65rem;margin:26px 0 10px}
+small,.label{color:#994726;font-size:12px;letter-spacing:.13em;font-weight:750;text-transform:uppercase}
+header,.bar,.controls{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.controls{position:sticky;top:0;padding:10px 0;z-index:2;background:#faf7ef}
+.pages{display:flex;gap:6px;margin:12px 0 4px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.pages a{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border-radius:40px;background:white;color:#203e32;text-decoration:none;font-size:14px;font-weight:600;border:1px solid #e5dece;white-space:nowrap}
+.pages a[aria-current="page"]{background:#224936;color:white;border-color:#224936}
+header button,.green,[aria-pressed="true"]{background:#224936;color:white;border-color:#224936}
+select{max-width:42%;padding:8px 10px}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:3px 0 8px;scrollbar-width:none}
+#chips button{flex:none;border-radius:40px;font-size:14px;min-height:40px;padding:6px 14px;border:1px solid #e5dece}
+.bar{margin:8px 0 14px;font-size:14px;flex-wrap:wrap}
+.toggles{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bar button{min-height:38px;padding:5px 12px;border-radius:40px;font-size:14px;font-weight:600;background:white;border:1px solid #e5dece}
+.bar button[aria-pressed="true"]{background:#224936;color:white;border-color:#224936}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(44%,218px),1fr));gap:22px 13px}
+.card{padding:0;text-align:left;background:transparent;align-self:start;border-radius:18px}
+.photo{display:block;aspect-ratio:1;overflow:hidden;background:#eae2d0;border-radius:18px;position:relative}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo i{display:block;width:100%;height:100%;background-size:400% 400%;transform:scale(1.065)}
+.card strong{display:block;font:600 1.15rem/1.14 Georgia,serif;letter-spacing:-.02em;margin:9px 0 4px}
+.meta{font-size:14px;color:#655c4d}
+.card .meta{font-size:13px}
+.heart{position:absolute;right:8px;top:8px;background:white;color:#ab422d;padding:2px 8px;border-radius:50%;font-size:15px;line-height:1.4;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.rank-badge{position:absolute;left:8px;top:8px;background:#994726;color:white;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:40px;line-height:1.25;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+#recipe{max-width:630px;margin:auto}
+#recipe .photo{max-width:340px;margin:auto}
+#recipe .controls button{font-size:15px}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:4px}
+.rank-pill{display:inline-flex;align-items:center;background:#994726;color:white;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:40px;line-height:1.3}
+.insp{margin:4px 0 8px;font-size:14px;color:#655c4d;font-style:italic}
+.nutr{margin:16px 0 6px;padding:12px 14px;border-radius:14px;background:white;border:1px solid #e5dece}
+.nutr-vals{font-size:15px;margin-top:3px}
+.nutr-note{margin:4px 0 14px;font-size:13px;color:#655c4d}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0 10px}
+.sec-head h3{margin:0}
+.seg{display:inline-flex;background:#ede9d9;border-radius:40px;padding:3px;gap:2px}
+.seg button{min-height:36px;padding:4px 12px;border-radius:40px;font-size:14px;font-weight:600;background:transparent;color:#203e32}
+.seg button[aria-pressed="true"]{background:#224936;color:white}
+.batch-note{background:#f3ecdc;border-left:3px solid #994726;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0 12px}
+.mult{color:#994726;font-weight:700}
+label{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e5dece;min-height:46px;padding:8px 0;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;min-height:0;flex:none;accent-color:#235336}
+input:checked+span{text-decoration:line-through;opacity:.6}
+ol{padding-left:26px}
+li{padding-left:6px;margin-bottom:13px}
+li::marker{color:#a54a2c;font-weight:bold}
+aside{background:#ede9d9;border-radius:16px;padding:16px 18px;margin:20px 0}
+.nextday-box{background:#f0f2e9;border:1px solid #d7dfcb}
+footer{margin-top:34px;font-size:13px;color:#756954}
+a{color:inherit}
+#credit{font-size:12px;color:#706459;text-align:center;overflow-wrap:anywhere;margin:8px 0 10px}
+#credit a{margin-right:5px}
+#empty{padding:24px 0}
+body:has(#recipe:not([hidden])){padding-top:0}
+.intro{font-size:15px;color:#4f493d;margin:4px 0 18px}
+.intro a{color:#994726;text-decoration:underline;text-underline-offset:2px}
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.rank-row{margin:0;padding:0;background:white;border:1px solid #e5dece;border-radius:14px;overflow:hidden}
+.rank-row a,.rank-row .static-row{display:flex;align-items:center;gap:12px;padding:12px 14px;text-decoration:none;min-height:54px}
+.rank-row a:active{background:#f3ecdc}
+.rank-num{flex:none;min-width:34px;height:34px;border-radius:50%;background:#224936;color:white;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.muted-row{background:#f4efe2}
+.muted-row .rank-num{background:#a59a86}
+.rank-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rank-body strong{font:600 1.05rem/1.22 Georgia,serif;letter-spacing:-.01em}
+.rank-body .meta{font-size:13px}
+.go{flex:none;color:#994726;font-size:24px;line-height:1;padding-left:4px}</style>
+</head>
+<body data-page="dinners">
+<main id="home">
+<header><small>The family cookbook</small><button type="button" id="pick">Surprise me</button></header>
+<nav class="pages" aria-label="Cookbook sections"><a href="./" aria-current="page">Dinners</a><a href="extras.html">Sides &amp; sweets</a><a href="ranking.html">NYT 50</a></nav>
 <h1>Dinner tonight</h1>
-<nav><input type="search" id="search" placeholder="Dish, ingredient, cuisine…" aria-label="Search dinners"><select id="time" aria-label="Maximum time"><option value="999">Any time</option><option value="25">≤ 25 min</option><option value="30">≤ 30 min</option><option value="45">≤ 45 min</option></select></nav>
-<div id="chips"></div><div class="bar"><span id="count" aria-live="polite"></span><button id="saved" aria-pressed="false">♡ Favorites</button></div>
-<div id="grid"></div><div id="empty" hidden>No dinners here yet. <button id="reset">Show all</button></div>
-<footer>Each recipe serves four. Times assume ingredients listed as cooked are ready. Pictures show serving ideas. Tap a dish for photo credits or an AI illustration label. Favorites stay on this device.</footer></main>
-<article id="recipe" hidden></article><script src="data.js?v=71"></script><script src="app.js"></script></html>
+<nav class="controls" aria-label="Search and filter">
+<input type="search" id="search" placeholder="Dish, ingredient, cuisine…" aria-label="Search dinners">
+<select id="time" aria-label="Maximum time">
+<option value="999">Any time</option>
+<option value="25">≤ 25 min</option>
+<option value="30">≤ 30 min</option>
+<option value="45">≤ 45 min</option>
+<option value="60">≤ 1 hr</option>
+</select>
+</nav>
+<div id="chips" role="group" aria-label="Categories"></div>
+<div class="bar">
+<span id="count" aria-live="polite"></span>
+<span class="toggles">
+<button type="button" id="nextday" aria-pressed="false">Next day</button>
+<button type="button" id="saved" aria-pressed="false">♡ Favorites</button>
+</span>
+</div>
+<div id="grid"></div>
+<div id="empty" hidden>No dinners here yet. <button type="button" id="reset">Show all</button></div>
+<footer>Each recipe serves four (toggle to eight inside a dish for doubled shopping quantities). Times assume ingredients listed as cooked are ready. Pictures show serving ideas. Tap a dish for photo credits or an AI illustration label. Favorites stay on this device.</footer>
+</main>
+<article id="recipe" hidden></article>
+<script src="data.js?v=ann3"></script>
+<script src="app.js?v=ann3"></script>
+</body>
+</html>

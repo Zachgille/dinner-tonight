@@ -1,5 +1,599 @@
 const data=[
  {
+  "id": "101",
+  "name": "Buttermilk-Brined Roast Chicken and Potatoes",
+  "time": 590,
+  "level": "Easy",
+  "cuisine": "American",
+  "yieldText": "Serves 4",
+  "ing": "1 whole 4 lb chicken, 2 cups buttermilk, 3 tbsp kosher salt, 1 tbsp packed light brown sugar, 4 garlic cloves smashed, 1 tsp black pepper, 1.5 lb baby Yukon gold potatoes halved, 2 tbsp olive oil, 12 oz trimmed green beans, 1 lemon halved, 2 tsp fresh thyme leaves",
+  "method": "Whisk buttermilk, salt, brown sugar, garlic, and black pepper in a bowl 2 minutes until dissolved. Coat the chicken inside and out with brine in a zip-top bag or container, seal, and refrigerate 8 hours. Scrape off thick buttermilk and blot lightly with paper towels. Set a rack in the lower third and preheat to 425\u00b0F. On a large rimmed baking sheet, toss halved potatoes with 1.5 tablespoons olive oil, thyme, and a pinch of salt; push them outward. Place chicken breast-side up centered with lemon halves cut-side down. Roast 20 minutes, lower to 400\u00b0F, and roast 25 minutes. Scatter green beans tossed with the remaining 0.5 tablespoon oil around the chicken. Roast 15 minutes until breast and inner thigh reach 165\u00b0F and potatoes turn crisp-tender. Rest 15 minutes before carving with the vegetables and roasted lemon.",
+  "tip": "For deeply bronzed crisp skin, scrape off excess buttermilk pooling and blot the bird lightly with paper towels before roasting so the surface browns instead of steaming.",
+  "group": "Chicken",
+  "credit": [
+   "Evan Swigart from Chicago, USA",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+   "Max's_Roasted_Chicken_-_Evan_Swigart.jpg"
+  ],
+  "tile": null,
+  "rank": 1,
+  "inspiration": "Buttermilk-Brined Roast Chicken"
+ },
+ {
+  "id": "102",
+  "name": "Smoky White Bean Shakshuka With Feta",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "North African",
+  "yieldText": "Serves 4",
+  "ing": "2 tbsp olive oil, 1 large yellow onion diced, 2 red bell peppers seeded and diced, 4 garlic cloves minced, 2 tsp sweet paprika, 1.5 tsp ground cumin, 0.25 tsp cayenne pepper, 1 can 28 oz crushed tomatoes, 1 can 15 oz cannellini beans drained and rinsed, 8 large eggs, 8 oz feta cheese crumbled, 0.25 cup chopped fresh parsley, 4 whole wheat pita breads, 0.5 tsp kosher salt, 0.25 tsp black pepper",
+  "method": "Dice onion, bell peppers, and garlic, and measure the spices (10 minutes). Heat olive oil in a 12-inch deep lidded skillet over medium heat. Cook onion, peppers, salt, and black pepper, stirring occasionally, for 10 minutes until softened and lightly golden at the edges. Stir in garlic, paprika, cumin, and cayenne for 1 minute until very fragrant. Add crushed tomatoes and drained, rinsed cannellini beans. Simmer uncovered over medium-low heat for 9 minutes, stirring twice, until slightly thickened. Make 8 shallow wells, crack one egg into each, and scatter feta around them. Cover tightly and cook over medium-low heat for 8 minutes until whites set and yolks are jammy, or 10 for firmer yolks. Meanwhile, warm pitas in a dry skillet over medium heat, 1 minute per side. Rest off heat 2 minutes, garnish with parsley, and serve.",
+  "tip": "Crack each egg into a small ramekin before sliding it into its sauce well so you can place all eight neatly without breaking a yolk or overcooking the first ones.",
+  "group": "Skillets & more",
+  "credit": [
+   "Calliopejen1",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+   "Shakshuka_by_Calliopejen1.jpg"
+  ],
+  "tile": null,
+  "rank": 2,
+  "inspiration": "Shakshuka With Feta"
+ },
+ {
+  "id": "104",
+  "name": "Spiced Red Lentil Soup With Greek Yogurt",
+  "time": 45,
+  "level": "Easy",
+  "cuisine": "Middle Eastern",
+  "yieldText": "Serves 4",
+  "ing": "2 tbsp olive oil, 1 large yellow onion diced, 2 medium carrots diced, 2 celery stalks diced, 4 garlic cloves minced, 1 tbsp grated fresh ginger, 2 tbsp tomato paste, 2 tsp ground cumin, 1 tsp ground coriander, 0.5 tsp ground turmeric, 0.25 tsp red pepper flakes, 1.75 cups dry split red lentils rinsed, 1 can 14.5 oz diced tomatoes, 6 cups low-sodium vegetable broth, 1 cup plain 2% Greek yogurt, 3 tbsp fresh lemon juice, 0.25 cup chopped fresh cilantro, 4 slices crusty sourdough bread toasted, 1 tsp kosher salt, 0.5 tsp black pepper",
+  "method": "Prep onion, carrots, celery, garlic, ginger, and lentils in 5 minutes. Heat olive oil in a large Dutch oven over medium heat. Add onion, carrots, celery, kosher salt, and black pepper. Cook 8 minutes, stirring occasionally, until softened. Stir in garlic, ginger, tomato paste, cumin, coriander, turmeric, and red pepper flakes. Cook 2 minutes until the paste darkens slightly and coats the vegetables. Pour in diced tomatoes, rinsed red lentils, and vegetable broth, scraping browned bits. Bring to a boil over high heat. Reduce to low, cover partially, and simmer 25 minutes, stirring occasionally, until lentils break down completely and soup turns thick and creamy. Off heat, pulse one-third briefly with an immersion blender. Stir in lemon juice. Rest 5 minutes while toasting sourdough. Ladle into bowls, top with Greek yogurt and cilantro, and serve with warm toasted sourdough.",
+  "tip": "Blend only a portion of the pot instead of pureeing everything smooth so the soup gains restaurant-style richness while keeping a satisfying rustic body.",
+  "group": "Soups & stews",
+  "credit": [
+   "Gilabrand at English Wikipedia",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "https://commons.wikimedia.org/wiki/File:Red_lentil_soup.jpg",
+   "Red_lentil_soup.jpg"
+  ],
+  "tile": null,
+  "rank": 4,
+  "inspiration": "Red Lentil Soup"
+ },
+ {
+  "id": "105",
+  "name": "Smoky Jollof Rice With Roasted Chicken",
+  "time": 75,
+  "level": "Moderate",
+  "cuisine": "West African",
+  "yieldText": "Serves 4",
+  "ing": "1.5 lb boneless skinless chicken thighs, 3 tbsp neutral oil divided, 1 tsp kosher salt, 0.5 tsp black pepper, 1 tsp smoked paprika, 1 can 14.5 oz whole plum tomatoes, 1 large red bell pepper seeded, 0.5 habanero pepper seeded, 1 large red onion divided, 3 garlic cloves, 1 tbsp chopped fresh ginger, 3 tbsp tomato paste, 1.5 cups parboiled long-grain rice rinsed, 2 cups low-sodium chicken broth, 1 tsp dried thyme, 1 tsp curry powder, 2 bay leaves, 1 large ripe plantain sliced on the bias",
+  "method": "Preheat oven to 425\u00b0F. Toss chicken with 1 tablespoon oil, half the salt, pepper, and smoked paprika on a foil-lined pan. Blend tomatoes, bell pepper, habanero, half the onion, garlic, and ginger smooth; thinly slice the rest. In a Dutch oven, fry tomato paste, sliced onion, and remaining salt in 1 tablespoon oil on medium-high 8 minutes, stirring, until brick-red and sweet. Simmer puree uncovered on medium 15 minutes until reduced one-third. Roast chicken 22 to 25 minutes until browned and 165\u00b0F; cover loosely. Stir in rice, broth, thyme, curry powder, and bay leaves. Boil on high, lower to very low, seal with double foil and lid, and steam 25 minutes. Fry plantains in remaining oil on medium 2 to 3 minutes per side until caramelized. Rest rice covered 10 minutes off heat; discard bay leaves, fluff, and serve.",
+  "tip": "Seal the Dutch oven rim with foil beneath the lid to trap steady steam so parboiled rice finishes fluffy and separate while the bottom builds smoky lightly toasted crust.",
+  "group": "Chicken",
+  "credit": [
+   "Otuo-Akyampong Boakye",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Jollof_rice_with_chicken.jpg",
+   "Jollof_rice_with_chicken.jpg"
+  ],
+  "tile": null,
+  "rank": 5,
+  "inspiration": "Jollof Rice"
+ },
+ {
+  "id": "107",
+  "name": "Chilled Heirloom Gazpacho With Chicken Toasts",
+  "time": 75,
+  "level": "Easy",
+  "cuisine": "Spanish",
+  "yieldText": "Serves 4",
+  "ing": "2.5 lb ripe heirloom or vine tomatoes cored and quartered, 1 English cucumber divided, 1 red bell pepper seeded and chopped, 0.5 small red onion roughly chopped, 2 garlic cloves, 3 tbsp sherry vinegar, 0.33 cup extra-virgin olive oil, 1 tbsp olive oil, 8 oz day-old sourdough bread divided, 1.25 lb boneless skinless chicken breast, 1.5 tsp smoked paprika, 0.5 tsp dried oregano, 1 tsp kosher salt, 0.5 tsp black pepper",
+  "method": "Tear 2 ounces sourdough and soak briefly with tomatoes. Reserve a quarter of the cucumber, finely diced, for garnish. Blend tomatoes, soaked bread, remaining cucumber, bell pepper, red onion, garlic, sherry vinegar, three-quarters of salt, and half the black pepper on high 2 minutes until smooth. Drizzle in 0.33 cup extra-virgin olive oil while blending until creamy and coral-colored (15 minutes prep). Cover and chill 60 minutes. In the last 15 minutes, slice chicken horizontally into thin cutlets. Rub with 0.5 tablespoon olive oil, smoked paprika, oregano, and remaining salt and pepper. Sear in a hot skillet over medium-high heat, 4 minutes per side, until browned and 165\u00b0F. Slice remaining 6 ounces sourdough, brush with 0.5 tablespoon olive oil, and toast at 400\u00b0F 5 minutes until golden. Serve cold gazpacho with reserved cucumber, warm sliced chicken, and toasts.",
+  "tip": "Stream the extra-virgin olive oil in slowly while blending at high speed so it emulsifies evenly into the tomato base for a silky restaurant-style texture rather than separating on top.",
+  "group": "Soups & stews",
+  "credit": [
+   "Haydn Blackey",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno,_Playa_Burriana_(cropped).jpg",
+   "Gazpacho_Malague\u00f1o_con_su_\u201cpica\u00edto\u201d_-_Moreno,_Playa_Burriana_(cropped).jpg"
+  ],
+  "tile": null,
+  "rank": 7,
+  "inspiration": "Gazpacho"
+ },
+ {
+  "id": "109",
+  "name": "Crisp Sugar-Glazed Bo Ssam Pork Wraps",
+  "time": 580,
+  "level": "Moderate",
+  "cuisine": "Korean-American",
+  "yieldText": "Serves 4",
+  "ing": "2 lb boneless pork shoulder trimmed of excess surface fat, 0.25 cup kosher salt, 0.25 cup white sugar, 0.25 cup packed dark brown sugar, 1 tsp extra kosher salt for crust, 1 cup dry short-grain white rice, 1.5 cups water, 5 scallions thinly sliced, 2 tbsp finely grated fresh ginger, 2 tbsp neutral oil, 1 tbsp sherry vinegar, 1 tbsp low-sodium soy sauce, 2 heads butter lettuce separated into leaves, 1 cup vegan kimchi, 0.25 cup ssamjang",
+  "method": "Mix 0.25 cup each kosher salt and white sugar. Rub over pork shoulder. Cover tightly in a snug baking dish and refrigerate 6 hours. Preheat oven to 300\u00b0F and discard cure liquid. Set pork fat-side up in a foil-lined small roasting pan. Roast uncovered 3 hours, basting hourly with pan juices, until fork-tender and 195\u00b0F to 200\u00b0F inside. In the final 45 minutes, boil rinsed rice with 1.5 cups water. Simmer covered on low 18 minutes. Rest covered off heat. Whisk scallions, ginger, neutral oil, sherry vinegar, and soy sauce. Remove pork, raise oven to 500\u00b0F, and spoon off nearly all rendered fat and liquid. Pack dark brown sugar and 1 teaspoon salt over top. Roast 12 minutes until dark, glossy, and bubbling. Rest 18 minutes, shred, and serve with rice, butter lettuce, vegan kimchi, ssamjang, and ginger-scallion sauce.",
+  "tip": "Spoon off virtually all rendered grease from the pan before adding the brown sugar crust so the glaze caramelizes deeply at 500\u00b0F without smoking or burning.",
+  "group": "Pork & lamb",
+  "credit": [
+   "Korea.net / Korean Culture and Information Service",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "https://commons.wikimedia.org/wiki/File:KOCIS_BOSSAM,_napa_wraps_with_pork_(4617665783).jpg",
+   "KOCIS_BOSSAM,_napa_wraps_with_pork_(4617665783).jpg"
+  ],
+  "tile": null,
+  "rank": 9,
+  "inspiration": "Momofuku's Bo Ssam"
+ },
+ {
+  "id": "112",
+  "name": "Classic Red Wine Beef Stew",
+  "time": 160,
+  "level": "Moderate",
+  "cuisine": "American",
+  "yieldText": "Serves 4",
+  "ing": "1.5 lb beef chuck roast trimmed and cut into 1.5-inch cubes, 2 tbsp olive oil, 1 large yellow onion chopped, 3 celery stalks sliced, 1 lb carrots peeled and cut into 1-inch chunks, 4 garlic cloves minced, 2 tbsp tomato paste, 3 tbsp all-purpose flour, 1 cup dry red wine, 3 cups low-sodium beef broth, 1 tsp fish sauce, 2 bay leaves, 3 sprigs fresh thyme, 1.5 lb Yukon gold potatoes cubed, 1 cup frozen green peas, 1.5 tsp kosher salt, 0.75 tsp black pepper",
+  "method": "Preheat oven to 325\u00b0F. Pat beef dry; season with 1 teaspoon salt and all black pepper. Heat olive oil in a Dutch oven over medium-high heat. Sear beef in two uncrowded batches 6 minutes each until dark brown on two sides; transfer out. Lower to medium and cook onion, celery, carrots, and remaining salt 6 minutes, stirring occasionally, until lightly browned. Stir in garlic and tomato paste 1 minute, then flour 1 minute until pasty. Add red wine and cook 5 minutes, scraping browned bits, until halved. Stir in broth, fish sauce, bay leaves, thyme, and beef with juices. Bring to a gentle simmer, cover tightly, and braise in the oven 90 minutes. Stir in potatoes, cover, and bake 25 minutes until fork-tender. Discard bay leaves and thyme stems, stir in frozen peas, and rest uncovered 5 minutes.",
+  "tip": "Dry the chuck cubes completely with paper towels and sear them in two spaced batches so they build a deep savory crust rather than steaming in their own liquid.",
+  "group": "Beef",
+  "credit": [
+   "Slayschips",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Beef_bourguignon_NYT.jpg",
+   "Beef_bourguignon_NYT.jpg"
+  ],
+  "tile": null,
+  "rank": 12,
+  "inspiration": "Old-Fashioned Beef Stew"
+ },
+ {
+  "id": "114",
+  "name": "Crisp Sheet-Pan Beef Bibimbap",
+  "time": 45,
+  "level": "Easy",
+  "cuisine": "Korean",
+  "yieldText": "Serves 4",
+  "ing": "1.5 cups dry short-grain white rice, 2.25 cups water, 1 lb 90% lean ground beef, 3 tbsp gochujang divided, 2 tbsp low-sodium soy sauce, 2 tbsp toasted sesame oil divided, 1 tbsp honey, 1 tbsp rice vinegar, 1 tbsp neutral oil, 2 large carrots julienned, 2 medium zucchini halved lengthwise and sliced, 8 oz cremini mushrooms sliced, 5 oz baby spinach, 4 large eggs, 2 tsp toasted sesame seeds",
+  "method": "Combine rinsed rice and water in a saucepan, boil, simmer covered on low 18 minutes, and rest. Preheat oven to 425\u00b0F with a large rimmed sheet inside 5 minutes. Toss carrots, zucchini, and mushrooms with 1 tablespoon toasted sesame oil. Mix beef with 1 tablespoon each gochujang and soy sauce, plus 0.5 tablespoon sesame oil (15 minutes). Roast vegetables on half the sheet 10 minutes. Scatter beef crumbles beside them and roast 14 minutes until charred and beef hits 160\u00b0F. Add spinach 2 minutes until wilted. Whisk remaining 2 tablespoons gochujang, 1 tablespoon soy sauce, honey, rice vinegar, and 0.5 tablespoon sesame oil. Fry eggs in neutral oil in a nonstick skillet over medium heat 3 minutes until whites set with crisp edges. Top 4 bowls of rice with vegetables, spinach, beef, eggs, sauce, and sesame seeds.",
+  "tip": "Preheat the empty sheet pan right inside the 425\u00b0F oven before spreading out the vegetables and beef so everything sizzles on contact and gains crisp bibimbap-style edges.",
+  "group": "Beef",
+  "credit": [
+   "Sous Chef",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
+   "Dolsot-bibimbap.jpg"
+  ],
+  "tile": null,
+  "rank": 14,
+  "inspiration": "Sheet-Pan Bibimbap"
+ },
+ {
+  "id": "115",
+  "name": "Chili Crisp Chicken Alfredo With Spinach",
+  "time": 30,
+  "level": "Easy",
+  "cuisine": "Fusion",
+  "yieldText": "Serves 4",
+  "ing": "12 oz dry fettuccine, 1 lb boneless skinless chicken breast thinly sliced, 1 tbsp olive oil, 1 tbsp unsalted butter, 4 garlic cloves minced, 1 cup half-and-half, 3 oz finely grated Parmesan cheese, 5 oz baby spinach, 3 tbsp soy-based chili crisp, 1 tsp kosher salt, 0.5 tsp black pepper",
+  "method": "Boil a large pot of salted water over high heat while slicing chicken and mincing garlic. Cook fettuccine 9 to 10 minutes, stirring occasionally, until al dente. Meanwhile, heat olive oil in a large deep skillet over medium-high heat. Season chicken with half the kosher salt and black pepper. Sear in one layer 3 minutes per side until golden and 165\u00b0F, then plate. Lower heat to medium-low, melt butter, and saut\u00e9 garlic 1 minute until fragrant without browning. Add half-and-half and remaining salt. Simmer gently 2 minutes until slightly thickened. Reserve 1 cup pasta water, drain fettuccine, and add with spinach. Off heat, toss vigorously with Parmesan and splashes of hot pasta water until glossy. Fold in chicken and 2 tablespoons chili crisp. Serve immediately, topped with the remaining 1 tablespoon chili crisp.",
+  "tip": "Turn off the burner before whisking in the finely grated Parmesan and use splashes of starchy pasta water so the cheese melts seamlessly into a glossy emulsion instead of clumping.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "Dllu",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Chicken_fettuccine_alfredo.JPG",
+   "Chicken_fettuccine_alfredo.JPG"
+  ],
+  "tile": null,
+  "rank": 15,
+  "inspiration": "Chili Crisp Fettuccine Alfredo with Spinach"
+ },
+ {
+  "id": "116",
+  "name": "Baked Feta With Broccolini and White Beans",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "Mediterranean",
+  "yieldText": "Serves 4",
+  "ing": "1 block 8 oz feta cheese patted dry, 2 cans 15 oz cannellini beans drained and rinsed, 1.5 lb broccolini trimmed, 1 pint cherry tomatoes, 4 garlic cloves thinly sliced, 1 lemon thinly sliced and seeded, 3 tbsp olive oil, 0.5 tsp crushed red pepper flakes, 1 tsp dried oregano, 0.25 cup toasted pepitas, 8 oz crusty sourdough bread cut into 4 thick slices, 0.5 tsp kosher salt, 0.25 tsp black pepper",
+  "method": "Preheat the oven to 425\u00b0F. Place the patted-dry block of feta in the center of a large rimmed baking sheet. In a large bowl, toss the cannellini beans, broccolini, cherry tomatoes, sliced garlic, lemon slices, olive oil, red pepper flakes, oregano, salt, and black pepper. Arrange the mixture evenly around the feta in a single layer so the broccolini roasts instead of steaming. Roast at 425\u00b0F for 25 minutes until the tomatoes burst, beans crisp slightly, and broccolini stems turn tender. Switch the oven to high broil. Place the sourdough slices on an empty rack below or in the pan corners. Broil 2 to 3 minutes, watching closely, until the feta blisters golden brown and the bread toasts lightly. Let stand 2 minutes, top with toasted pepitas, and serve straight from the pan with sourdough for scooping.",
+  "tip": "Blot the feta block completely dry before setting it in the pan and finish under the broiler for the last 2 to 3 minutes so the cheese gets deeply blistered edges without turning the broccolini mushy.",
+  "group": "Skillets & more",
+  "credit": [
+   "Delicious Adventures",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0",
+   "https://commons.wikimedia.org/wiki/File:Baked_feta_pasta.jpg",
+   "Baked_feta_pasta.jpg"
+  ],
+  "tile": null,
+  "rank": 16,
+  "inspiration": "Sheet-Pan Baked Feta with Broccolini, Tomatoes, and Lemon"
+ },
+ {
+  "id": "117",
+  "name": "Crisp Dumpling Tomato Salad With Chili Crisp",
+  "time": 35,
+  "level": "Easy",
+  "cuisine": "Chinese-American",
+  "yieldText": "Serves 4",
+  "ing": "24 oz frozen chicken and vegetable dumplings, 1.5 lb ripe tomatoes cut into bite-sized wedges, 1 English cucumber thinly sliced, 1.5 cups shelled cooked edamame, 4 large eggs, 4 scallions thinly sliced, 0.5 cup fresh cilantro leaves, 0.25 cup roasted peanuts roughly chopped, 2 tbsp neutral oil, 0.25 cup water, 2 tbsp soy-based chili crisp, 2 tbsp black vinegar or rice vinegar, 1 tbsp low-sodium soy sauce, 1 tsp fish sauce, 1 tsp toasted sesame oil, 1 tsp honey, 0.5 tsp kosher salt",
+  "method": "Lightly salt tomato wedges and drain in a colander. Simmer eggs 7 minutes, move to an ice bath, peel, and halve lengthwise. Slice cucumber, scallions, and cilantro. Whisk chili crisp, vinegar, soy sauce, fish sauce, sesame oil, honey, and remaining salt (10 minutes prep). Heat neutral oil in a 12-inch nonstick skillet over medium heat. Fry frozen dumplings flat-side down, in two batches if needed, 3 minutes until bottoms begin to turn golden. Add water (divided per batch), cover tightly, and steam over medium heat 6 minutes until thawed and 165\u00b0F inside. Uncover and cook 2 to 3 minutes until water evaporates and bottoms turn crisp and lacy. Pat tomatoes dry, then toss with cucumber, edamame, scallions, most cilantro, and half the vinaigrette on a platter. Top with dumplings, eggs, remaining vinaigrette, peanuts, and cilantro.",
+  "tip": "Salt and drain the sliced tomatoes in a colander before building the salad so their excess juice does not water down the tangy chili crisp vinaigrette or turn the crispy dumpling bottoms soggy.",
+  "group": "Skillets & more",
+  "credit": [
+   "Yeepunchmen",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg",
+   "\u53f0\u7063\u5357\u6295\u8349\u5c6f\u6c34\u9903Nantou,_Taiwan_Caotun_dumplings.jpg"
+  ],
+  "tile": null,
+  "rank": 17,
+  "inspiration": "Dumpling Tomato Salad with Chili Crisp Vinaigrette"
+ },
+ {
+  "id": "119",
+  "name": "Crisp Sheet-Pan Chicken With Garlic Yogurt",
+  "time": 60,
+  "level": "Easy",
+  "cuisine": "Mediterranean",
+  "yieldText": "Serves 4",
+  "ing": "2 lb bone-in skin-on chicken thighs, 1.75 lb baby gold potatoes halved, 3 tbsp olive oil divided, 1.5 tsp smoked paprika, 1 tsp dried oregano, 1.5 tsp kosher salt, 0.5 tsp black pepper, 1 cup plain 2% Greek yogurt, 2 garlic cloves finely grated divided, 1 large lemon zested and juiced, 4 oz baby arugula",
+  "method": "Preheat oven to 425\u00b0F. Pat chicken dry, halve potatoes, and zest and juice lemon. Mix Greek yogurt, 1 grated garlic clove, lemon zest, half the lemon juice, 0.5 teaspoon kosher salt, and 0.5 tablespoon olive oil, then chill. On a large rimmed baking sheet, toss potatoes with 1.5 tablespoons olive oil, 0.5 teaspoon salt, half the oregano, half the black pepper, and remaining garlic. Rub chicken with 0.5 tablespoon olive oil, smoked paprika, and remaining oregano, salt, and pepper. Set chicken skin-side up with space around each piece, surrounded by potatoes. Roast 40 minutes, turning potatoes halfway, until skin is crisp, chicken reaches 165\u00b0F, and potatoes are golden and tender. Rest 5 minutes while tossing arugula with remaining 0.5 tablespoon olive oil and remaining lemon juice. Swirl yogurt on a platter, top with arugula, potatoes, and chicken, and serve immediately.",
+  "tip": "Keep clear air space between each skin-side-up chicken thigh and toss the arugula off the hot sheet pan so the skin turns crackly and the greens stay crisp and peppery.",
+  "group": "Chicken",
+  "credit": [
+   "P1898",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "https://commons.wikimedia.org/wiki/File:Roasted_potatoes_chicken.jpg",
+   "Roasted_potatoes_chicken.jpg"
+  ],
+  "tile": null,
+  "rank": 19,
+  "inspiration": "Sheet-Pan Chicken with Potatoes, Arugula, and Garlic Yogurt"
+ },
+ {
+  "id": "122",
+  "name": "Brown Butter Gnocchi with Brussels Sprouts & Chicken Sausage",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "Italian-American",
+  "yieldText": "Serves 4",
+  "ing": "1 lb shelf-stable potato gnocchi, 1 lb Brussels sprouts trimmed and halved, 1 lb mild Italian chicken sausage casings removed, 4 tbsp unsalted butter, 1 tbsp olive oil, 12 fresh sage leaves, 2 garlic cloves minced, 0.33 cup walnuts roughly chopped, 2 oz finely grated Parmesan cheese, 1 lemon zested with 1 tbsp juice, 0.25 tsp red pepper flakes, 0.75 tsp kosher salt, 0.5 tsp black pepper",
+  "method": "Heat olive oil in a 12-inch skillet over medium-high heat. Brown chicken sausage, broken into bite-sized chunks, 8 minutes, stirring occasionally, until caramelized and 165\u00b0F; transfer to a plate. Sear Brussels sprouts cut-side down with half the salt and black pepper undisturbed 6 minutes, then toss and cook 4 minutes until tender and charred; remove. Lower to medium, melt 1 tablespoon butter, and sear dry unboiled gnocchi in a single layer 6 minutes, tossing halfway, until golden, crisp outside, and chewy inside; remove. Melt remaining 3 tablespoons butter over medium heat, swirling 3 minutes until foaming quiets and milk solids turn nutty amber. Cook sage, walnuts, garlic, and red pepper flakes 2 minutes until crisp and fragrant. Off heat, return everything and toss with lemon zest, juice, remaining salt, and Parmesan until glossy; serve hot.",
+  "tip": "Cook shelf-stable vacuum-packed gnocchi straight from the package without boiling them first so they brown into crisp buttery pillows with tender centers instead of turning mushy.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "Joy",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Pan-fried_Sweet_Potato_Gnocchi.jpg",
+   "Pan-fried_Sweet_Potato_Gnocchi.jpg"
+  ],
+  "tile": null,
+  "rank": 22,
+  "inspiration": "Crisp Gnocchi with Brussels Sprouts and Brown Butter"
+ },
+ {
+  "id": "124",
+  "name": "Caramelized Shallot Bucatini with Seared Chicken",
+  "time": 45,
+  "level": "Easy",
+  "cuisine": "Italian-American",
+  "yieldText": "Serves 4",
+  "ing": "12 ounces dried bucatini, 1 pound boneless skinless chicken breasts cut into 1-inch cubes, 3 tablespoons extra-virgin olive oil, 12 ounces shallots thinly sliced, 4 cloves garlic thinly sliced, 1/4 cup tomato paste, 2 teaspoons fish sauce, 1/2 teaspoon crushed red pepper flakes, 1/2 cup grated Parmesan, 1/2 cup chopped fresh parsley, 1 teaspoon lemon zest, 1 teaspoon kosher salt, 1/2 teaspoon black pepper",
+  "method": "Boil a large pot of salted water on high. Heat 1 tablespoon olive oil in a large skillet over medium-high until shimmering. Season chicken with half the salt and pepper; sear 6 to 7 minutes, turning once, until browned and 165\u00b0F, then remove. On medium heat, cook shallots with remaining 2 tablespoons oil and remaining salt, stirring occasionally, 16 to 18 minutes until golden and jammy; use medium-low if edges darken quickly. Add garlic and red pepper flakes 1 minute until fragrant. Stir in tomato paste and fish sauce 2 minutes until brick red and caramelized. Meanwhile, boil bucatini al dente, reserving 1 cup pasta water. Add 1/2 cup pasta water to the skillet, scraping browned bits. Toss in pasta, chicken, Parmesan, and more water until silky. Off heat, fold in parsley and lemon zest, and serve.",
+  "tip": "Slice the shallots crosswise into even rings so they soften and caramelize at the same pace without burning at the tips.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "10Rosso",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio.jpg",
+   "Spaghetti_aglio_e_olio.jpg"
+  ],
+  "tile": null,
+  "rank": 24,
+  "inspiration": "Caramelized Shallot Pasta"
+ },
+ {
+  "id": "125",
+  "name": "SF-Style Garlic Noodles with Seared Chicken",
+  "time": 35,
+  "level": "Easy",
+  "cuisine": "Vietnamese-American",
+  "yieldText": "Serves 4",
+  "ing": "12 ounces dried spaghetti, 1 pound boneless skinless chicken breasts sliced thin, 1 tablespoon neutral oil, 4 tablespoons unsalted butter, 12 cloves garlic finely minced, 2 tablespoons fish sauce, 1 tablespoon dark soy sauce, 2 teaspoons brown sugar, 8 ounces sugar snap peas trimmed, 3/4 cup grated Parmesan, 4 scallions thinly sliced, 1/2 teaspoon freshly ground black pepper, 1/2 teaspoon kosher salt, 4 lime wedges",
+  "method": "Boil salted water over high heat. Heat neutral oil in a wide skillet or wok over medium-high until glistening. Season chicken with kosher salt and half the black pepper. Sear in one layer 4 to 5 minutes until golden and 165\u00b0F; remove. Stir-fry snap peas 2 minutes until crisp-tender; remove. Meanwhile, boil spaghetti shy of al dente; reserve 3/4 cup water and drain. Mix fish sauce, dark soy sauce, and brown sugar. Reduce to medium-low and melt butter. Sizzle garlic 2 minutes, stirring constantly, until aromatic and pale gold. Add sauce; cook 30 seconds until bubbling. Toss pasta with 1/3 cup pasta water over low heat 1 to 2 minutes. Toss briskly with Parmesan and remaining pepper until glossy, adding water if dry. Off heat, fold in chicken and snap peas. Top with scallions and lime wedges.",
+  "tip": "Keep the heat strictly at medium-low once the garlic hits the butter because browned garlic turns bitter quickly and overshadows the savory umami sauce.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "Crustacean Beverly Hills",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "https://commons.wikimedia.org/wiki/File:Crustacean_Beverly_Hills_Garlic_Noodles.jpg",
+   "Crustacean_Beverly_Hills_Garlic_Noodles.jpg"
+  ],
+  "tile": null,
+  "rank": 25,
+  "inspiration": "San Francisco-Style Vietnamese American Garlic Noodles"
+ },
+ {
+  "id": "126",
+  "name": "Skillet Pork Chops in Lemon-Caper Sauce",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "Italian-American",
+  "yieldText": "Serves 4",
+  "ing": "4 boneless center-cut pork chops about 6 ounces each, 1/3 cup all-purpose flour, 2 tablespoons olive oil, 3 tablespoons unsalted butter, 4 cloves garlic minced, 3/4 cup low-sodium chicken broth, 3 tablespoons fresh lemon juice, 1 teaspoon lemon zest, 2 tablespoons drained capers, 1/4 cup chopped fresh parsley, 1 1/2 pounds baby Yukon gold potatoes halved, 1 pound green beans trimmed, 2 tablespoons olive oil for potatoes, 1 1/2 teaspoons kosher salt, 3/4 teaspoon black pepper",
+  "method": "Preheat oven to 425\u00b0F. On a rimmed sheet, toss potatoes cut-side down with 2 tablespoons oil, 1/2 teaspoon salt, and 1/4 teaspoon pepper; roast 25 to 30 minutes until tender and crisp. Pat chops dry, season with 3/4 teaspoon salt and 1/2 teaspoon pepper, and dredge in flour, shaking excess. Heat 2 tablespoons oil in a large skillet on medium-high until shimmering. Sear chops 3 to 4 minutes per side until browned and 145\u00b0F; tent loosely 3 minutes. Wipe only dark burnt flour. On medium, melt 1 tablespoon butter and cook garlic 30 seconds. Simmer broth and lemon juice 3 to 4 minutes, scraping drippings, until thickened. Off heat, swirl in 2 tablespoons butter, capers, zest, and parsley. Steam or saut\u00e9 beans with 1/4 teaspoon salt 4 minutes until crisp-tender. Spoon sauce and juices over chops; serve together.",
+  "tip": "Pat the pork chops completely dry before seasoning and dredging so the flour forms a thin golden crust instead of turning gummy in the skillet.",
+  "group": "Pork & lamb",
+  "credit": [
+   "Ceeseven",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Fried_Pork_Chop_in_Apple_Sauce_with_Potato_Salad.jpg",
+   "Fried_Pork_Chop_in_Apple_Sauce_with_Potato_Salad.jpg"
+  ],
+  "tile": null,
+  "rank": 26,
+  "inspiration": "Pork Chops in Lemon-Caper Sauce"
+ },
+ {
+  "id": "127",
+  "name": "Classic Baked Southern Macaroni and Cheese",
+  "time": 55,
+  "level": "Easy",
+  "cuisine": "Southern American",
+  "yieldText": "Serves 4",
+  "ing": "8 ounces dried elbow macaroni, 1 tablespoon unsalted butter, 1 1/2 tablespoons all-purpose flour, 1 cup evaporated milk, 1 cup whole milk, 2 large eggs beaten, 6 ounces sharp cheddar cheese shredded, 2 ounces Monterey Jack cheese shredded, 1 teaspoon Dijon mustard, 1/2 teaspoon smoked paprika, 1/4 teaspoon garlic powder, 1 pinch cayenne pepper, 1 pound broccoli florets, 1 tablespoon olive oil, 1 1/4 teaspoons kosher salt, 1/2 teaspoon black pepper",
+  "method": "Preheat oven to 350\u00b0F and grease an 8-inch square dish. Boil macaroni 2 minutes less than package directions in salted water; drain. Toss broccoli with olive oil and 1/4 teaspoon salt; roast at 350\u00b0F, 15 to 18 minutes, turning once, until tender and browned. Over medium heat, melt butter in a saucepan, whisk in flour, and cook 1 minute without browning. Whisk in evaporated and whole milk; simmer 4 to 5 minutes, whisking often, until thickened. Off heat, stir in mustard, paprika, garlic powder, cayenne, 1 teaspoon salt, and black pepper. Temper eggs with 1/4 cup warm sauce, then whisk back in. Melt in three-quarters of cheddar and all Monterey Jack. Fold in pasta, scrape into dish, and top with remaining cheddar. Bake uncovered 22 to 25 minutes until bubbling and golden. Rest 5 minutes; serve with broccoli.",
+  "tip": "Shred block cheese yourself instead of buying pre-shredded bags because anti-caking starches prevent the custard sauce from melting smoothly.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "Martin",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Baked_macaroni_and_cheese_1.jpg",
+   "Baked_macaroni_and_cheese_1.jpg"
+  ],
+  "tile": null,
+  "rank": 27,
+  "inspiration": "Southern Macaroni and Cheese"
+ },
+ {
+  "id": "128",
+  "name": "Dutch Oven Mississippi Chuck Roast",
+  "time": 195,
+  "level": "Easy",
+  "cuisine": "Southern American",
+  "yieldText": "Serves 4",
+  "ing": "2 pounds boneless beef chuck roast trimmed, 3 tablespoons unsalted butter, 1 cup low-sodium beef broth, 2 tablespoons soy sauce, 8 whole pepperoncini peppers, 1/4 cup pepperoncini brine, 1 teaspoon dried dill, 1 teaspoon dried parsley, 1 teaspoon garlic powder, 1 teaspoon onion powder, 1/2 teaspoon dried chives, 1 tablespoon neutral oil, 1 1/2 pounds Yukon gold potatoes peeled and cubed, 1/2 cup warm whole milk, 1 tablespoon unsalted butter for potatoes, 1 1/2 teaspoons kosher salt, 3/4 teaspoon black pepper",
+  "method": "Preheat oven to 300\u00b0F. Pat roast dry and season with 1 teaspoon salt and 1/2 teaspoon pepper. Heat neutral oil in a Dutch oven over medium-high until shimmering. Sear 4 minutes per side until deeply browned; remove from heat. Whisk beef broth, soy sauce, pepperoncini brine, dill, parsley, garlic powder, onion powder, and chives; pour around roast. Nestle pepperoncini peppers around beef and top with 3 tablespoons butter. Cover tightly and braise 2 hours 45 minutes to 3 hours until beef shreds effortlessly. In the final 25 minutes, simmer potatoes in salted water over medium-high 15 to 18 minutes until fork-tender. Drain and dry over low heat 1 minute. Mash with warm milk, 1 tablespoon butter, remaining 1/2 teaspoon salt, and 1/4 teaspoon pepper. Shred roast in juices, discard excess fat, and serve over mashed potatoes with extra peppers.",
+  "tip": "Skim off only the clear pooled fat from the surface after braising so the savory peppery jus stays rich and glossy rather than greasy.",
+  "group": "Beef",
+  "credit": [
+   "Mark Miller",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Pot_roast.jpg",
+   "Pot_roast.jpg"
+  ],
+  "tile": null,
+  "rank": 28,
+  "inspiration": "Mississippi Roast"
+ },
+ {
+  "id": "129",
+  "name": "Sticky Coconut Chicken Thighs and Jasmine Rice",
+  "time": 45,
+  "level": "Easy",
+  "cuisine": "Southeast Asian-Inspired",
+  "yieldText": "Serves 4",
+  "ing": "1 1/2 pounds boneless skinless chicken thighs, 1 can 13.5 ounce full-fat unsweetened coconut milk, 1/2 cup low-sodium chicken broth, 2 tablespoons soy sauce, 1 tablespoon fish sauce, 2 tablespoons dark brown sugar, 1 tablespoon honey, 4 cloves garlic minced, 1 tablespoon fresh ginger grated, 1 tablespoon neutral oil, 1 cup uncooked jasmine rice, 1 pound baby bok choy halved lengthwise, 4 scallions thinly sliced, 1/4 cup fresh cilantro leaves, 1 lime cut into wedges, 1 teaspoon kosher salt, 1/2 teaspoon black pepper",
+  "method": "Rinse jasmine rice until mostly clear. Combine with 1 1/4 cups water and 1/4 teaspoon salt in a small pot; boil on high, cover, and simmer low 15 minutes. Rest covered off heat 5 minutes. Meanwhile, pat chicken dry and season with remaining 3/4 teaspoon salt and pepper. Heat oil in a deep skillet over medium-high heat; sear chicken 4 to 5 minutes per side until golden. Pour off excess grease, lower to medium, and stir garlic and ginger 30 seconds until fragrant. Add coconut milk, broth, soy sauce, fish sauce, brown sugar, and honey, scraping browned bits. Simmer briskly uncovered 12 to 15 minutes, turning occasionally, until sticky, glossy, and 165\u00b0F. In the last 4 minutes, tuck bok choy cut-side down around chicken; cover until tender-crisp. Serve over fluffed rice with scallions, cilantro, and lime wedges.",
+  "tip": "Simmer the coconut sauce uncovered and let it bubble steadily so the sugar and coconut cream caramelize lightly into a clingy glaze instead of staying watery.",
+  "group": "Chicken",
+  "credit": [
+   "Fatimah Bello",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "https://commons.wikimedia.org/wiki/File:Coconut_rice_and_chicken.jpg",
+   "Coconut_rice_and_chicken.jpg"
+  ],
+  "tile": null,
+  "rank": 29,
+  "inspiration": "Sticky Coconut Chicken and Rice"
+ },
+ {
+  "id": "130",
+  "name": "Sheet-Pan Chicken Shawarma with Garlic Yogurt",
+  "time": 70,
+  "level": "Easy",
+  "cuisine": "Middle Eastern",
+  "yieldText": "Serves 4",
+  "ing": "1 3/4 pounds boneless skinless chicken thighs, 3 tablespoons olive oil, 2 tablespoons fresh lemon juice, 1 tablespoon ground cumin, 2 teaspoons smoked paprika, 2 teaspoons ground coriander, 1 teaspoon ground turmeric, 1/2 teaspoon ground cinnamon, 1/4 teaspoon cayenne pepper, 1 teaspoon garlic powder, 1 large red onion thickly sliced, 4 whole wheat pita breads 6-inch, 3/4 cup plain full-fat Greek yogurt, 1 clove garlic grated, 1 English cucumber diced, 1 pint cherry tomatoes halved, 1/4 cup crumbled feta cheese, 1/4 cup chopped fresh parsley, 1 1/2 teaspoons kosher salt, 1/2 teaspoon black pepper",
+  "method": "Whisk 2 tablespoons olive oil, 1 tablespoon lemon juice, cumin, paprika, coriander, turmeric, cinnamon, cayenne, garlic powder, 1 teaspoon salt, and black pepper. Coat chicken thighs and marinate at room temperature 30 minutes. Preheat oven to 425\u00b0F. Toss onion with 1 tablespoon olive oil and 1/4 teaspoon salt on a rimmed sheet pan. Lay chicken flat atop the onions in a single layer. Roast 22 to 25 minutes, flipping chicken halfway, until charred at edges and 165\u00b0F. Wrap pitas in foil and warm on the lower rack the last 5 minutes. Mix yogurt, garlic, remaining 1 tablespoon lemon juice, and 1/4 teaspoon salt. Toss cucumber, tomatoes, parsley, and feta in a bowl. Rest chicken 5 minutes, slice thinly, and serve with pitas, yogurt, and salad.",
+  "tip": "Arrange the chicken thighs flat on a dark rimmed sheet pan rather than crowding them in a glass dish so the spices roast and char properly instead of steaming.",
+  "group": "Chicken",
+  "credit": [
+   "Zebaarts",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Chicken_Shawarma.jpg",
+   "Chicken_Shawarma.jpg"
+  ],
+  "tile": null,
+  "rank": 30,
+  "inspiration": "Oven-Roasted Chicken Shawarma"
+ },
+ {
+  "id": "131",
+  "name": "Crispy Vinegar Chicken with Crushed Olives",
+  "time": 55,
+  "level": "Easy",
+  "cuisine": "Mediterranean-Inspired",
+  "yieldText": "Serves 4",
+  "ing": "2 pounds bone-in skin-on chicken thighs, 1/2 cup pitted Castelvetrano olives crushed, 2 tablespoons extra-virgin olive oil, 1/2 cup red wine vinegar, 1/2 cup low-sodium chicken broth, 1 tablespoon Dijon mustard, 4 cloves garlic smashed, 1 large shallot thinly sliced, 4 sprigs fresh thyme, 1 teaspoon lemon zest, 1/4 cup chopped fresh parsley, 1 1/2 pounds baby Yukon gold potatoes halved, 1 tablespoon olive oil for potatoes, 5 ounces baby arugula, 1 1/2 teaspoons kosher salt, 3/4 teaspoon black pepper",
+  "method": "Preheat oven to 425\u00b0F. Toss potatoes with 1 tablespoon olive oil, 1/2 teaspoon salt, and 1/4 teaspoon pepper. Roast on a sheet pan 25 to 30 minutes until tender and browned. Pat chicken dry; season with remaining 1 teaspoon salt and 1/2 teaspoon pepper. Place skin-side down in a cold oven-safe skillet. Render undisturbed on medium 10 to 12 minutes until golden and crisp. Plate chicken, keeping 1 tablespoon fat. Cook shallot, garlic, and thyme over medium-low 2 minutes until softened. Deglaze with red wine vinegar; simmer 3 minutes until halved. Whisk in broth and Dijon. Return chicken skin-side up above the liquid. Roast 15 to 18 minutes until 165\u00b0F. Smash olives; toss with 2 tablespoons extra-virgin olive oil, lemon zest, and parsley. Spoon over chicken. Serve with potatoes and arugula drizzled with warm pan jus.",
+  "tip": "Start the skin-on chicken thighs in a cold skillet so the fat renders slowly and produces crackling crisp skin without scorching the meat.",
+  "group": "Chicken",
+  "credit": [
+   "Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
+   "Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg"
+  ],
+  "tile": null,
+  "rank": 31,
+  "inspiration": "Vinegar Chicken with Crushed Olive Dressing"
+ },
+ {
+  "id": "132",
+  "name": "Slow-Braised Beef Birria Tacos and Consomm\u00e9",
+  "time": 210,
+  "level": "Moderate",
+  "cuisine": "Mexican",
+  "yieldText": "Serves 4",
+  "ing": "2 pounds boneless beef chuck roast cut into 3-inch chunks, 4 dried guajillo chiles stemmed and seeded, 2 dried ancho chiles stemmed and seeded, 1 dried arbol chile stemmed, 1 can 14.5 ounce fire-roasted diced tomatoes, 1 large white onion halved, 5 cloves garlic peeled, 1/4 cup apple cider vinegar, 4 cups low-sodium beef broth, 1 tablespoon neutral oil, 1 teaspoon dried Mexican oregano, 1 teaspoon ground cumin, 1/2 teaspoon ground coriander, 1 cinnamon stick, 2 whole cloves, 2 bay leaves, 12 corn tortillas, 2 ounces shredded Oaxaca cheese, 1/2 cup chopped fresh cilantro, 1/2 cup finely diced white onion, 2 limes cut into wedges, 1 1/2 teaspoons kosher salt, 1/2 teaspoon black pepper",
+  "method": "Soak guajillo, ancho, and arbol chiles in boiling water 15 minutes until pliable; drain, reserving 1/2 cup. Blend chiles, tomatoes, half the onion, garlic, vinegar, oregano, cumin, coriander, cloves, 1/2 teaspoon salt, and soaking water smooth. Season beef with 1 teaspoon salt and pepper. Heat oil in a Dutch oven on medium-high; sear beef 6 to 8 minutes until browned on two sides. Stir in strained puree 3 minutes until darkened and fragrant. Add broth, cinnamon, and bay leaves; boil, lower to low, cover tightly, and simmer 2.5 to 2.75 hours until fork-tender. Remove cinnamon and bay leaves; shred beef with a ladle of broth. Skim red fat into a skillet on medium. Dip tortillas, griddle 45 seconds per side until crisp-edged, fill with beef and Oaxaca cheese, and fold. Serve with consomm\u00e9, diced onion, cilantro, and limes.",
+  "tip": "Dip the tortillas only in the seasoned red fat floating on top of the consomm\u00e9 so they fry crisp and mahogany on the griddle without getting soggy.",
+  "group": "Beef",
+  "credit": [
+   "Octavio Documenta",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Birria_de_Calvillo.jpg",
+   "Birria_de_Calvillo.jpg"
+  ],
+  "tile": null,
+  "rank": 32,
+  "inspiration": "Beef Birria"
+ },
+ {
+  "id": "137",
+  "name": "French Onion Grilled Cheese and White Bean Soup",
+  "time": 55,
+  "level": "Easy",
+  "cuisine": "French-American",
+  "yieldText": "Serves 4",
+  "ing": "8 thick slices sourdough bread, 7 ounces Gruy\u00e8re cheese shredded, 3 large yellow onions thinly sliced, 2 tablespoons unsalted butter, 1 tablespoon olive oil, 1/2 cup low-sodium beef broth, 1 tablespoon balsamic vinegar, 3 sprigs fresh thyme, 1 can 15 ounce cannellini beans drained and rinsed, 2 cups low-sodium chicken broth, 2 cloves garlic minced, 4 ounces baby arugula, 1 tablespoon fresh lemon juice, 1 teaspoon kosher salt, 1/2 teaspoon black pepper",
+  "method": "Heat olive oil and 1 tablespoon butter in a large skillet over medium. Cook onions with 1/2 teaspoon salt, stirring occasionally, 30 to 35 minutes, lowering to medium-low once golden, until amber without scorching. In the last 15 minutes, simmer garlic, 1 sprig thyme, half the cannellini beans, and chicken broth on medium 10 minutes; mash half the beans and season with 1/4 teaspoon salt and pepper. Cook beef broth, balsamic vinegar, and remaining thyme with onions 3 minutes until nearly evaporated; discard stems and add black pepper. Layer half the Gruy\u00e8re, onions, and remaining Gruy\u00e8re between sourdough; butter outsides with remaining 1 tablespoon butter. Cook in a clean skillet on medium-low, 3 to 4 minutes per side, pressing until golden and melted. Toss arugula with lemon juice and remaining 1/4 teaspoon salt. Serve diagonally sliced sandwiches, soup, and arugula.",
+  "tip": "Keep the skillet over medium-low heat when toasting the sandwiches so the sourdough crisps evenly while giving the Gruy\u00e8re enough time to melt completely.",
+  "group": "Skillets & more",
+  "credit": [
+   "Maggie Hoffman",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich.jpg",
+   "Grilled_cheese_sandwich.jpg"
+  ],
+  "tile": null,
+  "rank": 37,
+  "inspiration": "French Onion Grilled Cheese"
+ },
+ {
+  "id": "138",
+  "name": "The Big Layered Beef Lasagna",
+  "time": 95,
+  "level": "Moderate",
+  "cuisine": "Italian-American",
+  "yieldText": "Serves 4",
+  "ing": "9 dried lasagna noodles, 1 pound 90 percent lean ground beef, 1 tablespoon olive oil, 1 medium yellow onion finely diced, 4 cloves garlic minced, 2 tablespoons tomato paste, 1 jar 24 ounce marinara sauce, 3/4 cup whole milk ricotta cheese, 1 large egg, 5 ounces shredded part-skim mozzarella, 1/3 cup grated Parmesan, 1 teaspoon dried oregano, 1/2 teaspoon dried basil, 1/4 teaspoon crushed red pepper flakes, 1/4 cup chopped fresh basil, 4 cups baby spinach, 1 tablespoon fresh lemon juice, 1 teaspoon kosher salt, 1/2 teaspoon black pepper",
+  "method": "Heat olive oil in a large skillet over medium-high. Cook onion 5 minutes until softened. Add beef, crumbling 7 to 8 minutes until browned and 160\u00b0F. Stir in garlic, tomato paste, oregano, dried basil, red pepper flakes, salt, and pepper; cook 2 minutes. Add marinara; simmer on medium-low 15 minutes until thick. Meanwhile, boil noodles in salted water 2 minutes under package directions. Drain and lay flat on an oiled baking sheet. Mix ricotta, egg, half the Parmesan, and fresh basil. Preheat oven to 375\u00b0F. Spread a thin sauce layer in an 8-inch square dish. Build three layers of 3 overlapping noodles, dividing ricotta, mozzarella, and sauce evenly; top with remaining Parmesan. Cover with tented foil; bake 25 minutes. Uncover and bake 15 minutes until bubbling and browned. Rest 15 minutes. Toss spinach with lemon juice and serve alongside.",
+  "tip": "Letting the baked lasagna rest a full 15 minutes allows the cheese and sauce to settle so every towering slice lifts out neatly instead of collapsing.",
+  "group": "Pasta & noodles",
+  "credit": [
+   "jules / stonesoup",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg",
+   "Lasagne_-_stonesoup.jpg"
+  ],
+  "tile": null,
+  "rank": 38,
+  "inspiration": "The Big Lasagna"
+ },
+ {
+  "id": "140",
+  "name": "Thai-Inspired Chicken Meatball Coconut Soup",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "Thai-Inspired",
+  "yieldText": "Serves 4",
+  "ing": "1 1/4 pounds ground chicken, 1 large egg, 1/3 cup panko breadcrumbs, 2 tablespoons fish sauce, 1 tablespoon neutral oil, 1 can 13.5 ounce full-fat unsweetened coconut milk, 4 cups low-sodium chicken broth, 6 ounces flat rice noodles, 2 baby bok choy coarsely chopped, 2 cups baby spinach, 2 tablespoons fresh ginger grated, 4 cloves garlic minced, 1 tablespoon brown sugar, 2 tablespoons fresh lime juice, 1/2 cup fresh cilantro stems and leaves chopped, 4 scallions sliced, 1/2 teaspoon crushed red pepper flakes, 1 teaspoon kosher salt, 1/4 teaspoon black pepper",
+  "method": "Gently mix ground chicken, egg, panko, half the ginger, garlic, scallions, and cilantro stems, 1 tablespoon fish sauce, 3/4 teaspoon salt, and pepper. With damp hands, roll 16 to 20 meatballs. Heat oil in a large pot on medium; brown meatballs in batches 3 to 4 minutes, turning gently, without cooking through; plate. Soften remaining ginger, garlic, and red pepper flakes 1 minute. Add broth, coconut milk, remaining 1 tablespoon fish sauce, brown sugar, and 1/4 teaspoon salt. Simmer gently on medium; poach meatballs 8 to 10 minutes until firm and 165\u00b0F. Meanwhile, soak or cook noodles per package until tender; drain. Stir in bok choy and spinach for 2 minutes until wilted. Off heat, add lime juice. Divide noodles among four bowls, ladle soup and meatballs on top, and top with cilantro leaves and remaining scallions.",
+  "tip": "Handle the ground chicken mixture gently and wet your hands between scoops so the meatballs stay tender and light instead of turning dense and rubbery.",
+  "group": "Soups & stews",
+  "credit": [
+   "ralphhogaboom",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "https://commons.wikimedia.org/wiki/File:Soup_with_meatballs-01.jpg",
+   "Soup_with_meatballs-01.jpg"
+  ],
+  "tile": null,
+  "rank": 40,
+  "inspiration": "Thai-Inspired Chicken Meatball Soup"
+ },
+ {
+  "id": "143",
+  "name": "Creamy Sun-Dried Tomato Marry Me Chicken",
+  "time": 35,
+  "level": "Easy",
+  "cuisine": "Italian-American",
+  "yieldText": "Serves 4",
+  "ing": "1 1/2 pounds boneless skinless chicken breasts sliced into 4 thin cutlets, 1/4 cup all-purpose flour, 2 tablespoons olive oil, 1 tablespoon unsalted butter, 4 cloves garlic minced, 3/4 cup low-sodium chicken broth, 1/2 cup heavy cream, 1/3 cup oil-packed sun-dried tomatoes drained and chopped, 1/2 cup grated Parmesan, 2 cups baby spinach, 8 ounces dried fettuccine, 1 teaspoon dried oregano, 1/2 teaspoon dried thyme, 1/4 teaspoon crushed red pepper flakes, 1/4 cup torn fresh basil, 1 teaspoon kosher salt, 1/2 teaspoon black pepper",
+  "method": "Boil fettuccine in a large pot of salted water over high heat until al dente; reserve 1/2 cup pasta water and drain. Meanwhile, pat chicken dry, season with salt and black pepper, and dredge lightly in flour, shaking off excess. Heat olive oil and butter in a large skillet over medium-high heat until foaming subsides. Sear cutlets 3 to 4 minutes per side until golden and 165\u00b0F; set aside. On medium heat, cook garlic, sun-dried tomatoes, oregano, thyme, and red pepper flakes 1 minute until fragrant. Pour in chicken broth, scrape browned bits, and simmer 2 minutes. Lower to medium-low and melt in heavy cream and Parmesan until velvety. Fold in spinach until wilted, loosening with pasta water if thick. Return chicken and juices for 1 minute to warm. Serve over fettuccine, topped with basil.",
+  "tip": "Slice the chicken breasts horizontally into even half-inch cutlets so they sear golden in minutes and stay juicy without drying out while finishing in the cream sauce.",
+  "group": "Chicken",
+  "credit": [
+   "Louiesemendez",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Chicken.jpg",
+   "Creamy_Mushroom_Chicken.jpg"
+  ],
+  "tile": null,
+  "rank": 43,
+  "inspiration": "Marry Me Chicken"
+ },
+ {
+  "id": "150",
+  "name": "Peruvian Roasted Chicken with Spicy Cilantro Sauce",
+  "time": 80,
+  "level": "Easy",
+  "cuisine": "Peruvian-Inspired",
+  "yieldText": "Serves 4",
+  "ing": "2 pounds bone-in skin-on chicken thighs, 3 tablespoons olive oil, 2 tablespoons soy sauce, 4 tablespoons fresh lime juice, 6 cloves garlic minced, 1 tablespoon ground cumin, 2 teaspoons smoked paprika, 1 teaspoon dried oregano, 1 cup packed fresh cilantro, 1 jalapeno seeded and chopped, 1/2 cup plain Greek yogurt, 2 tablespoons mayonnaise, 2 tablespoons grated Parmesan, 1 1/2 pounds baby gold potatoes halved, 1 English cucumber sliced, 2 Roma tomatoes sliced, 1 1/2 teaspoons kosher salt, 3/4 teaspoon black pepper",
+  "method": "Whisk 2 tablespoons olive oil, soy sauce, 2 tablespoons lime juice, 4 garlic cloves, cumin, paprika, oregano, 3/4 teaspoon salt, and 1/2 teaspoon pepper. Rub over chicken, including under skin; marinate 30 minutes at room temperature. Preheat oven to 425\u00b0F. Toss potatoes with 1 tablespoon olive oil, 1/4 teaspoon salt, and 1/4 teaspoon pepper. Set cut-side down around edges of a large rimmed baking sheet. Place chicken skin-side up in the center with spacing. Roast 35 to 40 minutes until bronzed, 165\u00b0F near the bone, and potatoes are golden and tender. Blend cilantro, jalape\u00f1o, remaining 2 garlic cloves, yogurt, mayonnaise, Parmesan, 2 tablespoons lime juice, and 1/4 teaspoon salt until smooth and bright green. Toss cucumber and tomatoes with remaining 1/4 teaspoon salt. Rest chicken 5 minutes; serve with potatoes, salad, and sauce.",
+  "tip": "Loosen the skin slightly to work the garlic-cumin marinade right onto the meat underneath so every bite carries bold flavor while the outer skin still crisps evenly.",
+  "group": "Chicken",
+  "credit": [
+   "Jorge Gobbi",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Pollo_a_la_brasa.jpg",
+   "Pollo_a_la_brasa.jpg"
+  ],
+  "tile": null,
+  "rank": 50,
+  "inspiration": "Peruvian Roasted Chicken with Spicy Cilantro Sauce"
+ },
+ {
   "id": "03",
   "name": "Chicken Piccata",
   "time": 25,
@@ -92,7 +686,9 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Bolognese_spaghetti.jpg",
    "Bolognese_spaghetti.jpg"
   ],
-  "tile": 21
+  "tile": 21,
+  "rank": 49,
+  "inspiration": "Marcella Hazan's Bolognese Sauce"
  },
  {
   "id": "18",
@@ -665,7 +1261,9 @@ const data=[
   "tip": "Add \u00bd sliced cucumber dressed with another teaspoon of vinegar for a cool, crisp contrast.",
   "group": "Pasta & noodles",
   "credit": null,
-  "tile": 45
+  "tile": 45,
+  "rank": 8,
+  "inspiration": "Gochujang Buttered Noodles"
  },
  {
   "id": "67",
@@ -839,7 +1437,13 @@ const data=[
   "tip": "Drizzle 1 tsp toasted sesame oil per bowl for nutty aroma.",
   "group": "Soups & stews",
   "credit": null,
-  "tile": 58
+  "tile": 58,
+  "nutrition": [
+   350,
+   23,
+   "Soba and shelled edamame",
+   "Sear 4 oz extra-firm tofu per bowl in 1 tsp sesame oil and add a soft-boiled egg."
+  ]
  },
  {
   "id": "80",
@@ -858,7 +1462,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Ribollita_Siena.jpg",
    "Ribollita_Siena.jpg"
   ],
-  "tile": 59
+  "tile": 59,
+  "nutrition": [
+   345,
+   15,
+   "White beans and bread",
+   "Top each slice of bread with 2 oz mozzarella and broil until bubbling."
+  ]
  },
  {
   "id": "81",
@@ -877,7 +1487,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Tomato_Shorba(soup).jpg",
    "Tomato_Shorba(soup).jpg"
   ],
-  "tile": 60
+  "tile": 60,
+  "nutrition": [
+   435,
+   10,
+   "Chickpeas and rice",
+   "Blend 1 lb silken tofu into the pot and add another drained can of chickpeas."
+  ]
  },
  {
   "id": "82",
@@ -896,7 +1512,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg",
    "Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg"
   ],
-  "tile": 61
+  "tile": 61,
+  "nutrition": [
+   325,
+   10,
+   "Black beans and corn",
+   "Add 3 oz cooked shredded chicken and 1 oz grated cheddar per bowl."
+  ]
  },
  {
   "id": "83",
@@ -915,7 +1537,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Slow_Cooker_Chicken_Enchilada_Soup_(27729096715).jpg",
    "Slow_Cooker_Chicken_Enchilada_Soup_(27729096715).jpg"
   ],
-  "tile": 62
+  "tile": 62,
+  "nutrition": [
+   575,
+   50,
+   "Chicken, beans and Monterey Jack",
+   "Already substantial. Finish with lime juice and pickled jalape\u00f1os."
+  ]
  },
  {
   "id": "84",
@@ -928,7 +1556,13 @@ const data=[
   "tip": "Swirl in 2 tbsp sour cream for cool tangy richness.",
   "group": "Soups & stews",
   "credit": null,
-  "tile": 63
+  "tile": 63,
+  "nutrition": [
+   590,
+   25,
+   "Chorizo and bread",
+   "For more protein, simmer a drained can of white beans with the potatoes."
+  ]
  },
  {
   "id": "85",
@@ -947,7 +1581,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Vegan_Garden_Corn_Chowder_with_Chives_(cropped).jpg",
    "Vegan_Garden_Corn_Chowder_with_Chives_(cropped).jpg"
   ],
-  "tile": 64
+  "tile": 64,
+  "nutrition": [
+   520,
+   23,
+   "Ham and dairy",
+   "Stir in a cup of frozen peas during the last 3 minutes for sweetness and extra protein."
+  ]
  },
  {
   "id": "86",
@@ -960,7 +1600,13 @@ const data=[
   "tip": "Stir in 1 tbsp unsweetened cocoa powder for deep smoky richness.",
   "group": "Soups & stews",
   "credit": null,
-  "tile": 65
+  "tile": 65,
+  "nutrition": [
+   500,
+   17,
+   "Black beans and kidney beans",
+   "Serve each bowl with \u00bd cup plain Greek yogurt, lime zest and a few toasted pepitas."
+  ]
  },
  {
   "id": "87",
@@ -979,7 +1625,13 @@ const data=[
    "https://commons.wikimedia.org/wiki/File:Bowl_of_cassoulet.JPG",
    "Bowl_of_cassoulet.JPG"
   ],
-  "tile": 66
+  "tile": 66,
+  "nutrition": [
+   680,
+   31,
+   "Pork sausage and white beans",
+   "Try a sharp mustard vinaigrette on the greens to cut the richness."
+  ]
  },
  {
   "id": "88",
@@ -992,7 +1644,13 @@ const data=[
   "tip": "Spoon 1 tbsp plain yogurt onto each bowl and add torn mint to brighten the rich broth.",
   "group": "Soups & stews",
   "credit": null,
-  "tile": 67
+  "tile": 67,
+  "nutrition": [
+   715,
+   21,
+   "Chickpeas and naan",
+   "For a protein boost, serve with \u00bd cup plain Greek yogurt per bowl."
+  ]
  },
  {
   "id": "89",

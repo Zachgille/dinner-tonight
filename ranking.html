@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7ef">
+<title>NYT 50 · Dinner tonight</title>
+<style>*{box-sizing:border-box}
+body{margin:auto;padding:18px 16px 64px;max-width:1100px;background:#faf7ef;color:#203e32;font:17px/1.52 system-ui,-apple-system,sans-serif}
+button,input,select{font:inherit;color:inherit;border:none;background:white;font-size:16px;min-height:45px;border-radius:14px;padding:10px 14px;cursor:pointer}
+input{cursor:text;width:100%;min-width:0}
+button:active{transform:scale(.98)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #994726;outline-offset:2px}
+h1,h2,h3{font:normal 2.25rem/1.05 Georgia,serif;margin:12px 0 16px;letter-spacing:-.035em}
+h1{font-size:clamp(2.4rem,7vw,4.4rem)}
+h3{font-size:1.65rem;margin:26px 0 10px}
+small,.label{color:#994726;font-size:12px;letter-spacing:.13em;font-weight:750;text-transform:uppercase}
+header,.bar,.controls{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.controls{position:sticky;top:0;padding:10px 0;z-index:2;background:#faf7ef}
+.pages{display:flex;gap:6px;margin:12px 0 4px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.pages a{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border-radius:40px;background:white;color:#203e32;text-decoration:none;font-size:14px;font-weight:600;border:1px solid #e5dece;white-space:nowrap}
+.pages a[aria-current="page"]{background:#224936;color:white;border-color:#224936}
+header button,.green,[aria-pressed="true"]{background:#224936;color:white;border-color:#224936}
+select{max-width:42%;padding:8px 10px}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:3px 0 8px;scrollbar-width:none}
+#chips button{flex:none;border-radius:40px;font-size:14px;min-height:40px;padding:6px 14px;border:1px solid #e5dece}
+.bar{margin:8px 0 14px;font-size:14px;flex-wrap:wrap}
+.toggles{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bar button{min-height:38px;padding:5px 12px;border-radius:40px;font-size:14px;font-weight:600;background:white;border:1px solid #e5dece}
+.bar button[aria-pressed="true"]{background:#224936;color:white;border-color:#224936}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(44%,218px),1fr));gap:22px 13px}
+.card{padding:0;text-align:left;background:transparent;align-self:start;border-radius:18px}
+.photo{display:block;aspect-ratio:1;overflow:hidden;background:#eae2d0;border-radius:18px;position:relative}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo i{display:block;width:100%;height:100%;background-size:400% 400%;transform:scale(1.065)}
+.card strong{display:block;font:600 1.15rem/1.14 Georgia,serif;letter-spacing:-.02em;margin:9px 0 4px}
+.meta{font-size:14px;color:#655c4d}
+.card .meta{font-size:13px}
+.heart{position:absolute;right:8px;top:8px;background:white;color:#ab422d;padding:2px 8px;border-radius:50%;font-size:15px;line-height:1.4;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.rank-badge{position:absolute;left:8px;top:8px;background:#994726;color:white;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:40px;line-height:1.25;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+#recipe{max-width:630px;margin:auto}
+#recipe .photo{max-width:340px;margin:auto}
+#recipe .controls button{font-size:15px}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:4px}
+.rank-pill{display:inline-flex;align-items:center;background:#994726;color:white;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:40px;line-height:1.3}
+.insp{margin:4px 0 8px;font-size:14px;color:#655c4d;font-style:italic}
+.nutr{margin:16px 0 6px;padding:12px 14px;border-radius:14px;background:white;border:1px solid #e5dece}
+.nutr-vals{font-size:15px;margin-top:3px}
+.nutr-note{margin:4px 0 14px;font-size:13px;color:#655c4d}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0 10px}
+.sec-head h3{margin:0}
+.seg{display:inline-flex;background:#ede9d9;border-radius:40px;padding:3px;gap:2px}
+.seg button{min-height:36px;padding:4px 12px;border-radius:40px;font-size:14px;font-weight:600;background:transparent;color:#203e32}
+.seg button[aria-pressed="true"]{background:#224936;color:white}
+.batch-note{background:#f3ecdc;border-left:3px solid #994726;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0 12px}
+.mult{color:#994726;font-weight:700}
+label{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e5dece;min-height:46px;padding:8px 0;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;min-height:0;flex:none;accent-color:#235336}
+input:checked+span{text-decoration:line-through;opacity:.6}
+ol{padding-left:26px}
+li{padding-left:6px;margin-bottom:13px}
+li::marker{color:#a54a2c;font-weight:bold}
+aside{background:#ede9d9;border-radius:16px;padding:16px 18px;margin:20px 0}
+.nextday-box{background:#f0f2e9;border:1px solid #d7dfcb}
+footer{margin-top:34px;font-size:13px;color:#756954}
+a{color:inherit}
+#credit{font-size:12px;color:#706459;text-align:center;overflow-wrap:anywhere;margin:8px 0 10px}
+#credit a{margin-right:5px}
+#empty{padding:24px 0}
+body:has(#recipe:not([hidden])){padding-top:0}
+.intro{font-size:15px;color:#4f493d;margin:4px 0 18px}
+.intro a{color:#994726;text-decoration:underline;text-underline-offset:2px}
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.rank-row{margin:0;padding:0;background:white;border:1px solid #e5dece;border-radius:14px;overflow:hidden}
+.rank-row a,.rank-row .static-row{display:flex;align-items:center;gap:12px;padding:12px 14px;text-decoration:none;min-height:54px}
+.rank-row a:active{background:#f3ecdc}
+.rank-num{flex:none;min-width:34px;height:34px;border-radius:50%;background:#224936;color:white;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.muted-row{background:#f4efe2}
+.muted-row .rank-num{background:#a59a86}
+.rank-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rank-body strong{font:600 1.05rem/1.22 Georgia,serif;letter-spacing:-.01em}
+.rank-body .meta{font-size:13px}
+.go{flex:none;color:#994726;font-size:24px;line-height:1;padding-left:4px}</style>
+</head>
+<body data-page="ranking">
+<main>
+<header><small>The family cookbook</small></header>
+<nav class="pages" aria-label="Cookbook sections"><a href="./">Dinners</a><a href="extras.html">Sides &amp; sweets</a><a href="ranking.html" aria-current="page">NYT 50</a></nav>
+<h1>NYT 50</h1>
+<p class="intro">Self-contained family adaptations inspired by the 2024 NYT Cooking anniversary list. Each rank reflects NYT popularity order as reported in <a href="https://docs.google.com/spreadsheets/d/1KQ7_maPM40YQ0rRkqKgl03Okxz8Eqh7858V2hZKUjFw/edit" target="_blank" rel="noopener noreferrer">Sarah Jannetti’s public spreadsheet</a>, not a score or rating. See the <a href="https://www.nytimes.com/interactive/2024/dining/best-nyt-cooking-recipes.html" target="_blank" rel="noopener noreferrer">original NYT interactive</a>. Seafood entries (#18, #20, #21, #23) are listed by title only.</p>
+<ol class="rank-list" aria-label="NYT 50 popularity list">
+<li value="1" class="rank-row"><a href="index.html#dish-101"><span class="rank-num">1</span><span class="rank-body"><strong>Buttermilk-Brined Roast Chicken</strong><span class="meta">Dinner · Family version: Buttermilk-Brined Roast Chicken and Potatoes</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="2" class="rank-row"><a href="index.html#dish-102"><span class="rank-num">2</span><span class="rank-body"><strong>Shakshuka With Feta</strong><span class="meta">Dinner · Family version: Smoky White Bean Shakshuka With Feta</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="3" class="rank-row"><a href="extras.html#dish-103"><span class="rank-num">3</span><span class="rank-body"><strong>No-Knead Bread</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="4" class="rank-row"><a href="index.html#dish-104"><span class="rank-num">4</span><span class="rank-body"><strong>Red Lentil Soup</strong><span class="meta">Dinner · Family version: Spiced Red Lentil Soup With Greek Yogurt</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="5" class="rank-row"><a href="index.html#dish-105"><span class="rank-num">5</span><span class="rank-body"><strong>Jollof Rice</strong><span class="meta">Dinner · Family version: Smoky Jollof Rice With Roasted Chicken</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="6" class="rank-row"><a href="extras.html#dish-106"><span class="rank-num">6</span><span class="rank-body"><strong>Plum Torte</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="7" class="rank-row"><a href="index.html#dish-107"><span class="rank-num">7</span><span class="rank-body"><strong>Gazpacho</strong><span class="meta">Dinner · Family version: Chilled Heirloom Gazpacho With Chicken Toasts</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="8" class="rank-row"><a href="index.html#dish-66"><span class="rank-num">8</span><span class="rank-body"><strong>Gochujang Buttered Noodles</strong><span class="meta">Dinner · Family version: Gochujang butter noodles with edamame</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="9" class="rank-row"><a href="index.html#dish-109"><span class="rank-num">9</span><span class="rank-body"><strong>Momofuku&#x27;s Bo Ssam</strong><span class="meta">Dinner · Family version: Crisp Sugar-Glazed Bo Ssam Pork Wraps</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="10" class="rank-row"><a href="extras.html#dish-110"><span class="rank-num">10</span><span class="rank-body"><strong>Chocolate Chip Cookies</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="11" class="rank-row"><a href="extras.html#dish-111"><span class="rank-num">11</span><span class="rank-body"><strong>Dutch Baby</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="12" class="rank-row"><a href="index.html#dish-112"><span class="rank-num">12</span><span class="rank-body"><strong>Old-Fashioned Beef Stew</strong><span class="meta">Dinner · Family version: Classic Red Wine Beef Stew</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="13" class="rank-row"><a href="extras.html#dish-113"><span class="rank-num">13</span><span class="rank-body"><strong>Strawberry Spoon Cake</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="14" class="rank-row"><a href="index.html#dish-114"><span class="rank-num">14</span><span class="rank-body"><strong>Sheet-Pan Bibimbap</strong><span class="meta">Dinner · Family version: Crisp Sheet-Pan Beef Bibimbap</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="15" class="rank-row"><a href="index.html#dish-115"><span class="rank-num">15</span><span class="rank-body"><strong>Chili Crisp Fettuccine Alfredo with Spinach</strong><span class="meta">Dinner · Family version: Chili Crisp Chicken Alfredo With Spinach</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="16" class="rank-row"><a href="index.html#dish-116"><span class="rank-num">16</span><span class="rank-body"><strong>Sheet-Pan Baked Feta with Broccolini, Tomatoes, and Lemon</strong><span class="meta">Dinner · Family version: Baked Feta With Broccolini and White Beans</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="17" class="rank-row"><a href="index.html#dish-117"><span class="rank-num">17</span><span class="rank-body"><strong>Dumpling Tomato Salad with Chili Crisp Vinaigrette</strong><span class="meta">Dinner · Family version: Crisp Dumpling Tomato Salad With Chili Crisp</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="18" class="rank-row muted-row"><div class="static-row"><span class="rank-num">18</span><span class="rank-body"><strong>Coconut Fish and Tomato Bake</strong><span class="meta">Seafood · title only</span></span></div></li>
+<li value="19" class="rank-row"><a href="index.html#dish-119"><span class="rank-num">19</span><span class="rank-body"><strong>Sheet-Pan Chicken with Potatoes, Arugula, and Garlic Yogurt</strong><span class="meta">Dinner · Family version: Crisp Sheet-Pan Chicken With Garlic Yogurt</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="20" class="rank-row muted-row"><div class="static-row"><span class="rank-num">20</span><span class="rank-body"><strong>Coconut-Miso Salmon Curry</strong><span class="meta">Seafood · title only</span></span></div></li>
+<li value="21" class="rank-row muted-row"><div class="static-row"><span class="rank-num">21</span><span class="rank-body"><strong>Lemony Shrimp and Bean Stew</strong><span class="meta">Seafood · title only</span></span></div></li>
+<li value="22" class="rank-row"><a href="index.html#dish-122"><span class="rank-num">22</span><span class="rank-body"><strong>Crisp Gnocchi with Brussels Sprouts and Brown Butter</strong><span class="meta">Dinner · Family version: Brown Butter Gnocchi with Brussels Sprouts &amp; Chicken Sausage</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="23" class="rank-row muted-row"><div class="static-row"><span class="rank-num">23</span><span class="rank-body"><strong>Shrimp Scampi with Orzo</strong><span class="meta">Seafood · title only</span></span></div></li>
+<li value="24" class="rank-row"><a href="index.html#dish-124"><span class="rank-num">24</span><span class="rank-body"><strong>Caramelized Shallot Pasta</strong><span class="meta">Dinner · Family version: Caramelized Shallot Bucatini with Seared Chicken</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="25" class="rank-row"><a href="index.html#dish-125"><span class="rank-num">25</span><span class="rank-body"><strong>San Francisco-Style Vietnamese American Garlic Noodles</strong><span class="meta">Dinner · Family version: SF-Style Garlic Noodles with Seared Chicken</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="26" class="rank-row"><a href="index.html#dish-126"><span class="rank-num">26</span><span class="rank-body"><strong>Pork Chops in Lemon-Caper Sauce</strong><span class="meta">Dinner · Family version: Skillet Pork Chops in Lemon-Caper Sauce</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="27" class="rank-row"><a href="index.html#dish-127"><span class="rank-num">27</span><span class="rank-body"><strong>Southern Macaroni and Cheese</strong><span class="meta">Dinner · Family version: Classic Baked Southern Macaroni and Cheese</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="28" class="rank-row"><a href="index.html#dish-128"><span class="rank-num">28</span><span class="rank-body"><strong>Mississippi Roast</strong><span class="meta">Dinner · Family version: Dutch Oven Mississippi Chuck Roast</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="29" class="rank-row"><a href="index.html#dish-129"><span class="rank-num">29</span><span class="rank-body"><strong>Sticky Coconut Chicken and Rice</strong><span class="meta">Dinner · Family version: Sticky Coconut Chicken Thighs and Jasmine Rice</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="30" class="rank-row"><a href="index.html#dish-130"><span class="rank-num">30</span><span class="rank-body"><strong>Oven-Roasted Chicken Shawarma</strong><span class="meta">Dinner · Family version: Sheet-Pan Chicken Shawarma with Garlic Yogurt</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="31" class="rank-row"><a href="index.html#dish-131"><span class="rank-num">31</span><span class="rank-body"><strong>Vinegar Chicken with Crushed Olive Dressing</strong><span class="meta">Dinner · Family version: Crispy Vinegar Chicken with Crushed Olives</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="32" class="rank-row"><a href="index.html#dish-132"><span class="rank-num">32</span><span class="rank-body"><strong>Beef Birria</strong><span class="meta">Dinner · Family version: Slow-Braised Beef Birria Tacos and Consommé</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="33" class="rank-row"><a href="extras.html#dish-133"><span class="rank-num">33</span><span class="rank-body"><strong>Extra-Creamy Scrambled Eggs</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="34" class="rank-row"><a href="extras.html#dish-134"><span class="rank-num">34</span><span class="rank-body"><strong>Gochujang Caramel Cookies</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="35" class="rank-row"><a href="extras.html#dish-135"><span class="rank-num">35</span><span class="rank-body"><strong>Limonada (Brazilian Lemonade)</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="36" class="rank-row"><a href="extras.html#dish-136"><span class="rank-num">36</span><span class="rank-body"><strong>Tinto de Verano</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="37" class="rank-row"><a href="index.html#dish-137"><span class="rank-num">37</span><span class="rank-body"><strong>French Onion Grilled Cheese</strong><span class="meta">Dinner · Family version: French Onion Grilled Cheese and White Bean Soup</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="38" class="rank-row"><a href="index.html#dish-138"><span class="rank-num">38</span><span class="rank-body"><strong>The Big Lasagna</strong><span class="meta">Dinner · Family version: The Big Layered Beef Lasagna</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="39" class="rank-row"><a href="extras.html#dish-139"><span class="rank-num">39</span><span class="rank-body"><strong>Cheesy Hasselback Potato Gratin</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="40" class="rank-row"><a href="index.html#dish-140"><span class="rank-num">40</span><span class="rank-body"><strong>Thai-Inspired Chicken Meatball Soup</strong><span class="meta">Dinner · Family version: Thai-Inspired Chicken Meatball Coconut Soup</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="41" class="rank-row"><a href="extras.html#dish-141"><span class="rank-num">41</span><span class="rank-body"><strong>Creamy Double-Garlic Mashed Potatoes</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="42" class="rank-row"><a href="extras.html#dish-142"><span class="rank-num">42</span><span class="rank-body"><strong>Guacamole</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="43" class="rank-row"><a href="index.html#dish-143"><span class="rank-num">43</span><span class="rank-body"><strong>Marry Me Chicken</strong><span class="meta">Dinner · Family version: Creamy Sun-Dried Tomato Marry Me Chicken</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="44" class="rank-row"><a href="extras.html#dish-144"><span class="rank-num">44</span><span class="rank-body"><strong>Black Sesame Rice Krispies Treats</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="45" class="rank-row"><a href="extras.html#dish-145"><span class="rank-num">45</span><span class="rank-body"><strong>Croissants</strong><span class="meta">Sides &amp; sweets · Family version: Croissants (Shortcut Puff Pastry Crescents)</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="46" class="rank-row"><a href="extras.html#dish-146"><span class="rank-num">46</span><span class="rank-body"><strong>Cranberry Curd Tart</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="47" class="rank-row"><a href="extras.html#dish-147"><span class="rank-num">47</span><span class="rank-body"><strong>Katharine Hepburn&#x27;s Brownies</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="48" class="rank-row"><a href="extras.html#dish-148"><span class="rank-num">48</span><span class="rank-body"><strong>Chocolate Lava Cake for Two</strong><span class="meta">Sides &amp; sweets</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="49" class="rank-row"><a href="index.html#dish-24"><span class="rank-num">49</span><span class="rank-body"><strong>Marcella Hazan&#x27;s Bolognese Sauce</strong><span class="meta">Dinner · Family version: Spaghetti Bolognese</span></span><span class="go" aria-hidden="true">›</span></a></li>
+<li value="50" class="rank-row"><a href="index.html#dish-150"><span class="rank-num">50</span><span class="rank-body"><strong>Peruvian Roasted Chicken with Spicy Cilantro Sauce</strong><span class="meta">Dinner</span></span><span class="go" aria-hidden="true">›</span></a></li>
+</ol>
+<footer>Tap any linked title to open the self-contained family adaptation in Dinners or Sides &amp; sweets.</footer>
+</main>
+</body>
+</html>
+
