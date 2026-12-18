@@ -24,7 +24,7 @@
   const featuredPos = new Map(FEATURED.map((id, i) => [id, i]));
   const originalOrder = new Map(data.map((r, i) => [String(r.id), i]));
 
-  const KEEPERS = new Set([
+  const KEEPERS = new Set(['151','152','153','154',
     '01','02','05','06','10','11','13','14','15','16',
     '22','23','24','25','48','50','51','53','76','78',
     '80','81','82','83','84','85','86','87','88','90',
@@ -115,6 +115,7 @@
     const ctx = g + ' ' + n;
     const safe = 'Refrigerate in shallow containers within 2 hours (1 hour above 90°F). ';
     const lead = keeper ? 'Good next day. ' : 'Best fresh. ';
+    if (r.left) return {heading:'Next day · Good keeper',body:r.left+' '+safe+'Reheat hot portions to 165°F.'};
     let detail;
 
     if (/soup|stew|chili|chowder|broth|bisque/.test(ctx)) {
@@ -273,7 +274,7 @@
     document.title = r.name + ' • ' + pageTitle;
     const [who, lic, url, src] = r.credit || [];
     const credit = who
-      ? '<a href="' + esc(src) + '">Photo by ' + esc(who) + '</a> · ' + (url ? '<a href="' + esc(url) + '">' + esc(lic) + '</a>' : esc(lic)) + ' · cropped for display'
+      ? (r.id==='152'?'Harissa paste · ':'') + '<a href="' + esc(src) + '">Photo by ' + esc(who) + '</a> · ' + (url ? '<a href="' + esc(url) + '">' + esc(lic) + '</a>' : esc(lic)) + ' · cropped for display'
       : 'AI illustration';
 
     const rankPill = r.rank != null

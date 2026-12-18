@@ -23,14 +23,14 @@ const data=[
  },
  {
   "id": "102",
-  "name": "Smoky White Bean Shakshuka With Feta",
+  "name": "Smoky Shakshuka with Feta, White Beans & Za\u2019atar",
   "time": 40,
   "level": "Easy",
   "cuisine": "North African",
   "yieldText": "Serves 4",
-  "ing": "2 tbsp olive oil, 1 large yellow onion diced, 2 red bell peppers seeded and diced, 4 garlic cloves minced, 2 tsp sweet paprika, 1.5 tsp ground cumin, 0.25 tsp cayenne pepper, 1 can 28 oz crushed tomatoes, 1 can 15 oz cannellini beans drained and rinsed, 8 large eggs, 8 oz feta cheese crumbled, 0.25 cup chopped fresh parsley, 4 whole wheat pita breads, 0.5 tsp kosher salt, 0.25 tsp black pepper",
-  "method": "Dice onion, bell peppers, and garlic, and measure the spices (10 minutes). Heat olive oil in a 12-inch deep lidded skillet over medium heat. Cook onion, peppers, salt, and black pepper, stirring occasionally, for 10 minutes until softened and lightly golden at the edges. Stir in garlic, paprika, cumin, and cayenne for 1 minute until very fragrant. Add crushed tomatoes and drained, rinsed cannellini beans. Simmer uncovered over medium-low heat for 9 minutes, stirring twice, until slightly thickened. Make 8 shallow wells, crack one egg into each, and scatter feta around them. Cover tightly and cook over medium-low heat for 8 minutes until whites set and yolks are jammy, or 10 for firmer yolks. Meanwhile, warm pitas in a dry skillet over medium heat, 1 minute per side. Rest off heat 2 minutes, garnish with parsley, and serve.",
-  "tip": "Crack each egg into a small ramekin before sliding it into its sauce well so you can place all eight neatly without breaking a yolk or overcooking the first ones.",
+  "ing": "2 tbsp olive oil, 1 large yellow onion diced, 2 red bell peppers seeded and diced, 4 garlic cloves minced, 2 tsp sweet paprika, 1.5 tsp ground cumin, 0.25 tsp cayenne pepper, 1 can 28 oz crushed tomatoes, 1 can 15 oz cannellini beans drained and rinsed, 8 large eggs, 8 oz feta cheese crumbled, 0.25 cup chopped fresh parsley, 4 whole wheat pita breads, 0.5 tsp kosher salt, 0.25 tsp black pepper, 2 tsp za\u2019atar",
+  "method": "Dice onion, bell peppers, and garlic, and measure the spices (10 minutes). Heat olive oil in a 12-inch deep lidded skillet over medium heat. Cook onion, peppers, salt, and black pepper, stirring occasionally, for 10 minutes until softened and lightly golden at the edges. Stir in garlic, paprika, cumin, and cayenne for 1 minute until very fragrant. Add crushed tomatoes and drained, rinsed cannellini beans. Simmer uncovered over medium-low heat for 9 minutes, stirring twice, until slightly thickened. Make 8 shallow wells, crack one egg into each, and scatter feta around them. Cover tightly and cook over medium-low heat for 8 minutes or until the whites and yolks are set. Meanwhile, warm pitas in a dry skillet over medium heat, 1 minute per side. Rest off heat 2 minutes, sprinkle the za\u2019atar over the warm feta, garnish with parsley, and serve.",
+  "tip": "To save a portion for tomorrow, set aside some tomato and bean sauce before adding eggs. Reheat that sauce to 165\u00b0F, then cook fresh eggs in it.",
   "group": "Skillets & more",
   "credit": [
    "Calliopejen1",
@@ -1447,78 +1447,81 @@ const data=[
  },
  {
   "id": "80",
-  "name": "White Bean Kale Soup",
-  "time": 25,
+  "name": "Italian Sausage, White Bean & Kale Soup",
+  "time": 45,
   "level": "Easy",
   "cuisine": "Italian",
-  "ing": "30 oz cannellini beans rinsed, 4 cups chopped kale, 4 cups vegetable broth, 1 cup diced onion, 3 minced garlic cloves, 2 tbsp olive oil, 1/2 tsp rosemary, 1/2 tsp salt, 4 slices crusty bread.",
-  "method": "Saut\u00e9 onion in oil over medium heat 4 minutes until translucent. Add garlic and rosemary 1 minute until fragrant. Pour in broth, beans, and salt. Simmer 10 minutes, mashing a few beans to thicken. Stir in kale 3 minutes until bright green and tender. Serve with crusty bread.",
-  "tip": "Finish with 1/4 cup grated Parmesan for salty umami richness.",
+  "ing": "1 lb Italian pork sausage casings removed, two 15 oz cans drained cannellini beans, 1 large bunch Tuscan kale stems removed and chopped, 4 cups low sodium chicken broth, 1 large yellow onion diced, 5 cloves garlic minced, 1 tbsp finely chopped fresh rosemary, 1/2 tsp crushed red pepper flakes, 1 tsp kosher salt, 1/2 tsp freshly ground black pepper, 1 whole lemon zested and juiced, 4 slices crusty bread 40g each",
+  "method": "Place the Italian pork sausage in a dry heavy Dutch oven over medium-high heat with no added oil and cook 8 minutes, breaking it into small chunks until deeply browned and cooked to an internal temperature of 160\u00b0F. Add the diced onion, kosher salt, and black pepper to the rendered sausage fat and cook over medium heat for 6 minutes until softened and lightly golden. Stir in the minced garlic, chopped fresh rosemary, and crushed red pepper flakes and cook 1 minute until fragrant. Pour in the chicken broth and drained cannellini beans, scraping up all browned bits from the bottom of the pot, then bring to a boil and simmer uncovered for 12 minutes so the broth turns velvety. Lightly mash about 1 cup of the beans against the side of the pot with the back of a spoon to thicken the broth naturally. Stir in the chopped kale and simmer 5 minutes until tender and deep emerald green. Meanwhile, toast the 4 slices of crusty bread on a baking sheet in a 400\u00b0F oven for 6 minutes until crisp and golden. Remove the pot from heat, stir in the lemon zest and lemon juice, adjust salt if needed, and serve piping hot with one slice of toasted bread per bowl.",
+  "tip": "Brown the sausage slowly in a dry pot until crisp dark edges form and finish off the heat with both lemon zest and juice to brighten the rich pork fat.",
   "group": "Soups & stews",
   "credit": [
-   "Ta4e Negodue",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "https://commons.wikimedia.org/wiki/File:Ribollita_Siena.jpg",
-   "Ribollita_Siena.jpg"
+   "Joy",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Zuppa_Tosacana.jpg",
+   "Zuppa_Tosacana.jpg"
   ],
   "tile": 59,
   "nutrition": [
-   345,
-   15,
-   "White beans and bread",
-   "Top each slice of bread with 2 oz mozzarella and broil until bubbling."
-  ]
+   630,
+   34,
+   "Pork sausage, cannellini beans and toast",
+   "Mash some of the beans for a thicker broth."
+  ],
+  "left": "Keep the toast dry. Thin the beans with broth as you reheat."
  },
  {
   "id": "81",
-  "name": "Tomato Chickpea Coconut Soup",
-  "time": 25,
+  "name": "Ginger-Lime Chicken & Chickpea Curry Soup",
+  "time": 40,
   "level": "Easy",
-  "cuisine": "Indian",
-  "ing": "14 oz coconut milk, 15 oz crushed tomatoes, 15 oz chickpeas rinsed, 2 cups vegetable broth, 1 tbsp oil, 1 tbsp curry powder, 1/2 tsp salt, 2 cups cooked basmati rice.",
-  "method": "Bloom curry powder in oil over medium heat 1 minute until fragrant. Pour in tomatoes, coconut milk, broth, chickpeas, and salt. Bring to a boil, then simmer uncovered 12 minutes until thickened and chickpeas are tender. Ladle into bowls alongside warm basmati rice.",
-  "tip": "Stir in 1 tbsp fresh lime juice to brighten the rich coconut broth.",
+  "cuisine": "Indian-Inspired",
+  "ing": "1 tbsp neutral oil, 1 lb raw boneless skinless chicken breast diced into 1 inch cubes, 1 medium yellow onion diced, 4 cloves garlic minced, 2 tbsp grated fresh ginger, 2 tbsp mild yellow curry powder, 1 tsp ground cumin, 1/2 tsp ground turmeric, 1/4 tsp cayenne pepper, 1 tsp kosher salt, 15 oz crushed tomatoes, one 15 oz can drained chickpeas, 14 oz full fat coconut milk, 3 cups low sodium chicken broth, 2 cups cooked basmati rice, 1 whole lime zested and juiced, 1/4 cup chopped fresh cilantro",
+  "method": "Heat the neutral oil in a large pot over medium-high heat until shimmering. Pat the diced chicken breast dry, season with half the kosher salt, and sear in a single layer for 4 minutes without stirring constantly until lightly golden outside; transfer to a plate. Lower heat to medium, add the diced onion and remaining salt to the pot, and cook 5 minutes until soft and translucent. Add the garlic, grated ginger, curry powder, cumin, turmeric, and cayenne, stirring constantly for 1 minute until deeply fragrant and toasted. Pour in the crushed tomatoes, drained chickpeas, full fat coconut milk, and chicken broth, scraping up the spiced bits from the pot. Bring to a boil over medium-high heat, then reduce heat to medium-low and simmer uncovered for 10 minutes. Return the chicken and any accumulated juices to the pot and simmer gently for 5 to 6 minutes until the chicken reaches an internal temperature of 165\u00b0F. Remove from heat, stir in the lime zest and lime juice, then ladle over bowls holding 1/2 cup cooked basmati rice each and top with chopped cilantro.",
+  "tip": "Blooming the curry powder, cumin, turmeric, and fresh ginger directly in the onion base for a full minute unlocks fat-soluble spice aromas before any liquid hits the pot.",
   "group": "Soups & stews",
   "credit": [
-   "Radhikamprabhu82",
+   "Rashmiwalia85",
    "CC BY-SA 4.0",
    "https://creativecommons.org/licenses/by-sa/4.0",
-   "https://commons.wikimedia.org/wiki/File:Tomato_Shorba(soup).jpg",
-   "Tomato_Shorba(soup).jpg"
+   "https://commons.wikimedia.org/wiki/File:Chicken_Coconut_Curry.jpg",
+   "Chicken_Coconut_Curry.jpg"
   ],
   "tile": 60,
   "nutrition": [
-   435,
-   10,
-   "Chickpeas and rice",
-   "Blend 1 lb silken tofu into the pot and add another drained can of chickpeas."
-  ]
+   580,
+   34,
+   "Chicken breast, chickpeas and rice",
+   "Use full-fat coconut milk for the richest broth."
+  ],
+  "left": "Keep the rice separate. Reheat the soup gently and add lime at the table."
  },
  {
   "id": "82",
-  "name": "Creamy Tortilla Soup",
-  "time": 25,
+  "name": "Smoky Chipotle Chicken Tortilla Soup",
+  "time": 35,
   "level": "Easy",
-  "cuisine": "Tex-Mex",
-  "ing": "15 oz fire roasted tomatoes, 15 oz black beans rinsed, 1 cup frozen corn, 4 cups broth, 1/2 cup heavy cream, 1 tbsp chili powder, 1/2 tsp salt, 2 cups tortilla strips, 4 lime wedges.",
-  "method": "Simmer tomatoes, beans, corn, broth, chili powder, and salt over medium heat 12 minutes until steaming. Blend half until smooth, then stir back in with cream off heat. Warm over low heat 2 minutes without boiling until velvety. Ladle into bowls with lime wedges and crisp tortilla strips.",
-  "tip": "Top with 1 diced avocado for cool buttery richness.",
+  "cuisine": "Mexican-Inspired",
+  "ing": "1 medium yellow onion diced, 4 cloves garlic minced, 2 tbsp minced chipotle peppers in adobo sauce, 1 tbsp adobo sauce, 1 1/2 tsp ground cumin, 1 tsp smoked paprika, 1 tsp dried oregano, 1 tsp kosher salt, 1/2 tsp freshly ground black pepper, 15 oz fire roasted diced tomatoes, 15 oz drained black beans, 1 cup frozen sweet corn, 4 cups low sodium chicken broth, 12 oz cooked shredded chicken breast, 1/2 cup heavy cream, 1 whole lime juiced, 1/4 cup chopped fresh cilantro, 2 oz crisp tortilla strips, 4 oz shredded sharp cheddar cheese",
+  "method": "Place the diced onion and 1/4 cup of the chicken broth in a large pot over medium-high heat and cook 5 minutes, stirring occasionally, until the liquid evaporates and the onion softens. Lower heat to medium and stir in the garlic, minced chipotle peppers, adobo sauce, cumin, smoked paprika, dried oregano, kosher salt, and black pepper; cook 2 minutes until darkened and smoky. Add the fire roasted diced tomatoes, drained black beans, frozen corn, and remaining chicken broth, then bring to a boil over medium-high heat. Reduce heat to medium-low and simmer uncovered for 12 minutes so the flavors concentrate. Stir in the cooked shredded chicken breast and simmer 4 minutes until warmed through to 165\u00b0F. Take the pot off the heat, swirl in the heavy cream and fresh lime juice, and taste for salt and heat. Divide among four generous bowls and top each evenly with chopped cilantro, 1 oz shredded cheddar cheese, and 1/2 oz crisp tortilla strips.",
+  "tip": "Toasting the adobo sauce and smoked paprika briefly before adding the broth gives the soup fire-cooked depth, while stirring in the lime juice and cream off the heat keeps the finish silky and bright.",
   "group": "Soups & stews",
   "credit": [
-   "Elizabethcasasola",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg",
-   "Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg"
+   "TheCulinaryGeek",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "https://commons.wikimedia.org/wiki/File:Chicken_Tortilla_Soup.jpg",
+   "Chicken_Tortilla_Soup.jpg"
   ],
   "tile": 61,
   "nutrition": [
-   325,
-   10,
-   "Black beans and corn",
-   "Add 3 oz cooked shredded chicken and 1 oz grated cheddar per bowl."
-  ]
+   585,
+   42,
+   "Chicken breast, black beans and cheddar",
+   "Start with one spoonful of chipotle for a milder bowl."
+  ],
+  "left": "Pack the tortilla strips and cheese separately. Reheat gently to keep the cream smooth."
  },
  {
   "id": "83",
@@ -1837,5 +1840,85 @@ const data=[
   "group": "Grains & veg",
   "credit": null,
   "tile": 79
+ },
+ {
+  "id": "151",
+  "group": "Pork & lamb",
+  "tile": null,
+  "name": "Vietnamese Lemongrass Pork Lettuce Cups",
+  "time": 40,
+  "level": "Easy",
+  "cuisine": "Vietnamese",
+  "ing": "1 1/2 lb ground pork, 2 tbsp finely minced lemongrass stalk white part only, 2 shallots thinly sliced, 5 cloves garlic minced, 3 tbsp fish sauce, 2 tbsp brown sugar, 1 tbsp neutral oil, 1/2 tsp freshly ground black pepper, 1 tsp kosher salt, 1/4 cup fresh lime juice, 2 tbsp warm water, 1 tbsp granulated sugar, 1 Thai red chili thinly sliced, 3 cups cooked jasmine rice, 2 heads butter lettuce leaves separated and dried, 1 English cucumber julienned, 2 medium carrots shredded, 1 cup fresh mint leaves, 1 cup fresh cilantro leaves",
+  "method": "Make the lime dressing by whisking 1 1/2 tbsp of the fish sauce, fresh lime juice, warm water, granulated sugar, 1 clove of the minced garlic, and the sliced Thai red chili in a small bowl until the sugar dissolves; set aside. Heat the neutral oil in a large skillet over medium-high heat until shimmering. Add the ground pork in an even layer, season with kosher salt and black pepper, and cook undisturbed for 4 minutes so the bottom browns deeply. Break the pork up, add the sliced shallots, minced lemongrass, and remaining minced garlic, and cook 4 to 5 minutes until the pork reaches an internal temperature of 160\u00b0F and the aromatics are golden. Stir in the remaining 1 1/2 tbsp fish sauce and brown sugar, tossing over medium-high heat for 2 minutes until sticky, caramelized, and glossy. Arrange the warm jasmine rice, butter lettuce leaves, julienned cucumber, shredded carrots, mint, cilantro, pork skillet, and lime dressing at the table so everyone can build loaded crisp cups drizzled with dressing.",
+  "tip": "Let the pork sear undisturbed in a hot skillet before breaking it apart, then caramelize the brown sugar and fish sauce for the final two minutes to create savory charred edges that rival grilled lemongrass pork.",
+  "credit": [
+   "Peachyeung316",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Thai_style_minced_pork_with_lettuce_wrap.jpg",
+   "Thai_style_minced_pork_with_lettuce_wrap.jpg"
+  ],
+  "left": "Pack the pork and rice apart from the chilled lettuce, herbs and dressing. Assemble just before eating."
+ },
+ {
+  "id": "152",
+  "group": "Skillets & more",
+  "tile": null,
+  "name": "Harissa Turkey & Crispy Rice with Mint Yogurt",
+  "time": 35,
+  "level": "Easy",
+  "cuisine": "North African-Inspired",
+  "ing": "1 1/2 lb ground turkey, 3 tbsp mild harissa paste, 2 tbsp olive oil, 1 large yellow onion diced, 4 cloves garlic minced, 1 1/2 tsp ground cumin, 1 tsp smoked paprika, 1 tsp kosher salt, 1/2 tsp freshly ground black pepper, 3 cups cold cooked basmati rice, 1/4 cup low sodium chicken broth, 2 cups baby spinach leaves, 1 whole lemon zested and juiced, 1 cup whole milk plain Greek yogurt, 1/4 cup chopped fresh mint, 1/4 cup chopped fresh flat leaf parsley",
+  "method": "Mix the plain Greek yogurt with half the lemon zest, 1 tbsp of the lemon juice, and a pinch of kosher salt in a small bowl; refrigerate until serving. Heat 1 tbsp of the olive oil in a 12-inch cast-iron or heavy oven-safe skillet over medium-high heat. Add the ground turkey, kosher salt, and black pepper and cook 7 minutes, breaking it into small crumbles until browned and cooked to an internal temperature of 165\u00b0F. Add the diced onion and cook 4 minutes until softened, then stir in the garlic, harissa paste, cumin, and smoked paprika for 2 minutes until darkened and glossy. Deglaze with the chicken broth, fold in the baby spinach until wilted, and transfer the turkey mixture to a large bowl. Wipe out the skillet lightly, heat the remaining 1 tbsp olive oil over medium heat, and spread the cold cooked basmati rice in an even compact layer; cook undisturbed for 7 minutes until the underside forms a crisp golden crust. Spoon the warm spiced turkey back over the crispy rice, squeeze over the remaining lemon juice and zest, and scatter with mint and parsley. Scoop straight from the skillet into bowls and top each generous serving with a thick swirl of cold lemony yogurt.",
+  "tip": "Spreading chilled rice into an oiled skillet and leaving it completely untouched for seven minutes builds a nutty golden crust that balances the smoky harissa turkey and cool tangy yogurt.",
+  "credit": [
+   "Miansari66",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "https://commons.wikimedia.org/wiki/File:Harissa_Sauce.JPG",
+   "Harissa_Sauce.JPG"
+  ],
+  "left": "Keep the yogurt cold. Reheat the turkey and rice in a lightly oiled skillet to crisp up the bottom again."
+ },
+ {
+  "id": "153",
+  "group": "Beef",
+  "tile": null,
+  "name": "Cuban Ropa Vieja with Peppers & Olives",
+  "time": 150,
+  "level": "Moderate",
+  "cuisine": "Cuban",
+  "ing": "2 lb flank steak cut into 3 large sections, 2 tbsp olive oil, 1 large yellow onion thinly sliced, 1 red bell pepper thinly sliced, 1 yellow bell pepper thinly sliced, 1 green bell pepper thinly sliced, 5 cloves garlic minced, 2 tbsp tomato paste, 15 oz crushed tomatoes, 2 cups low sodium beef broth, 2 tbsp sherry vinegar, 2 tsp ground cumin, 1 1/2 tsp dried oregano, 1 tsp smoked paprika, 2 bay leaves, 1 1/2 tsp kosher salt, 1/2 tsp freshly ground black pepper, 3/4 cup sliced pimento stuffed green olives, 2 tbsp green olive brine, 4 cups cooked long grain white rice, 1/4 cup chopped fresh cilantro",
+  "method": "Preheat the oven to 325\u00b0F. Pat the flank steak dry and season generously with kosher salt and black pepper. Heat the olive oil in a heavy Dutch oven over medium-high heat and sear the steak in batches for 4 minutes per side until deeply browned; transfer to a plate. Lower heat to medium, add the sliced onion and all three bell peppers with a pinch of salt, and cook 8 minutes until softened and lightly charred at the edges. Stir in the garlic, tomato paste, cumin, dried oregano, and smoked paprika, cooking 2 minutes until fragrant and brick red. Pour in the sherry vinegar to scrape up the browned bits, then add the crushed tomatoes, beef broth, bay leaves, and green olive brine. Return the steak and any resting juices to the pot, bring to a boil on the stove, cover tightly, and braise in the 325\u00b0F oven for 80 to 90 minutes until the beef pulls apart effortlessly with two forks. Transfer the steak to a cutting board, shred it into long ribbons with the grain, and return it to the pot along with the sliced green olives. Simmer uncovered on the stovetop over medium-low heat for 8 minutes so the sauce clings richly to every strand, discard the bay leaves, and adjust salt. Spoon generous mounds over warm white rice and finish with chopped cilantro.",
+  "tip": "Splashing briny green olive juice straight into the braising liquid and shredding the beef back into the reduced pepper sauce seasons every strand from the inside out and delivers unmistakable Cuban tang.",
+  "credit": [
+   "El Mono Espa\u00f1ol",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "https://commons.wikimedia.org/wiki/File:Ropa_vieja_plato_cubano_por_excelencia_1.jpg",
+   "Ropa_vieja_plato_cubano_por_excelencia_1.jpg"
+  ],
+  "left": "Keep the shredded beef in the pepper sauce and the rice in a separate container. Add a splash of broth when reheating."
+ },
+ {
+  "id": "154",
+  "group": "Pork & lamb",
+  "tile": null,
+  "name": "Kimchi Fried Rice with Pork & Crispy Eggs",
+  "time": 30,
+  "level": "Easy",
+  "cuisine": "Korean",
+  "ing": "1 lb boneless pork tenderloin diced into 1/2 inch cubes, 2 cups chopped vegan napa cabbage kimchi, 1/3 cup kimchi brine, 4 cups cold cooked short grain white rice, 4 large eggs, 2 tbsp neutral oil, 1 tbsp toasted sesame oil, 2 tbsp low sodium soy sauce, 1 tbsp gochujang, 1 tsp granulated sugar, 3 cloves garlic minced, 1 tbsp minced fresh ginger, 4 scallions thinly sliced whites and greens separated, 1/2 tsp kosher salt, 1/4 tsp freshly ground black pepper, 1 tbsp toasted sesame seeds",
+  "method": "Whisk the kimchi brine, soy sauce, gochujang, and granulated sugar together in a small bowl and set aside. Heat 1 tbsp of the neutral oil in a large wok or 12-inch skillet over medium-high heat until shimmering. Add the diced pork tenderloin, kosher salt, and black pepper in a single layer and cook 6 to 7 minutes, turning occasionally, until deeply browned on the edges and cooked to an internal temperature of 160\u00b0F. Add the scallion whites, garlic, and minced ginger and stir-fry 1 minute until aromatic, then add the chopped kimchi and stir-fry 3 minutes until caramelized and lightly dried. Add the cold cooked short grain rice, breaking up any clumps, and press it into an even layer over high heat for 2 minutes so the bottom crisps lightly. Pour in the gochujang sauce mixture and stir-fry 3 minutes until every grain is glossy and stained bright red, then turn off the heat and drizzle in the toasted sesame oil. In a separate nonstick skillet, heat the remaining 1 tbsp neutral oil over medium-high heat and crack in the 4 eggs; fry 2 minutes until the edges turn lacy and crisp, then flip and cook 2 minutes more until both whites and yolks are fully set with no raw or runny center. Divide the fried rice into four generous bowls, top each with a crispy fully cooked egg, and finish with scallion greens and toasted sesame seeds.",
+  "tip": "Stir-frying the chopped kimchi until its excess moisture evaporates before adding cold rice prevents sogginess and concentrates the tangy funk, while flipping the eggs gives lacy crisp edges with fully cooked yolks.",
+  "credit": [
+   "Korea.net / Korean Culture and Information Service",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "https://commons.wikimedia.org/wiki/File:Kimchi_Fried_Rice.jpg",
+   "Kimchi_Fried_Rice.jpg"
+  ],
+  "left": "Reserve the extra fried rice before adding eggs. Reheat the rice in a skillet and fry fresh eggs for the second meal."
  }
 ]
